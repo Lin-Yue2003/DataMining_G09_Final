@@ -1,5 +1,14 @@
 # 交接版變更記錄
 
+## V6.1 評估補正（2026-12-14）
+
+- 更正原文的分析單位為配對判斷；單段 threshold Accuracy／AP 不可直接對照 Table3。
+- 新增 development OOF pair-ranking audit，以及新的差分 paired LR、內層 accuracy 選參、完整五折與 LOPO 入口。
+- published reference、舊 OOF 診斷、新 paired refit 三種結果分開，原 50/52 維缺少時拒絕訓練。
+- Notebook 新增配對結果與預設關閉的訓練區塊；新 run IDs／獨立 paired 指紋避免混用。
+- 記錄舊目錄搜尋造成部分 holdout 前綴／標籤意外接觸，沒有最終測試計分；不再宣稱完全未見過。
+
+
 ## V6.0（2026-12-14）
 
 - 將V1–V5探索程式整理成共用package，Notebook只呼叫同一套split／模型／metric／final gate，不另實作另一套標準。

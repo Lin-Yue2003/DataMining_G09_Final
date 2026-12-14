@@ -1,0 +1,5 @@
+model,pair_accuracy,correct_pairs,evaluated_pairs,completed_folds,complete_development
+PAIR_ER24,0.6358267716535433,323.0,508,5,True
+PAIR_ER24_IND,0.594488188976378,302.0,508,5,True
+PAIR_ER24_JOINT,0.6496062992125984,330.0,508,5,True
+PAIR_TFIDF5000,0.5649606299212598,287.0,508,5,True

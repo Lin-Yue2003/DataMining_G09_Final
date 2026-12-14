@@ -1,0 +1,2 @@
+model,pair_accuracy,correct_pairs,evaluated_pairs,completed_folds,complete_development
+PAIR_ER24,0.0,0.0,1,1,False

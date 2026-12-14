@@ -1,0 +1,13 @@
+{
+  "tests_run": 20,
+  "tests_passed": 18,
+  "optional_neural_skipped": 2,
+  "notebook_code_cells": 18,
+  "paired_refit_models_complete": 4,
+  "development_pairs": 508,
+  "lopo_engineering_folds_only": 1,
+  "original_50_52_features_reproduced": false,
+  "full_paper_benchmark_run": false,
+  "holdout_evaluated": false,
+  "holdout_researcher_exposure": "partial accidental prefix and label exposure; see docs/DATA_ACCESS_LOG.md"
+}

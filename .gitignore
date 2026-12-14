@@ -32,3 +32,8 @@ outputs/final_frozen/
 
 # Reconstructed byte-identical bank; versioned part00/part01 are retained
 cache/development_bank.npz
+
+cache/paper2018_training_only/
+!outputs/pair_diagnostic_v1/
+!outputs/paired_dev_grouped5_v1/
+!outputs/paired_dev_lopo_smoke_v1/

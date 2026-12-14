@@ -1,5 +1,8 @@
 # 結果表與文章用語規範
 
+> V6.1 補正：本文件原有 AP／R20／單段 Accuracy 規則屬於獨立預警實驗，不能證明優於 2018。原論文的 paired-classifier 與 LOPO 對照改由 `configs/paper2018_protocol.json` 及 [PAPER2018_COMPARISON.md](PAPER2018_COMPARISON.md) 定義。原 50/52 維特徵尚未重現。保留集資訊狀態另見 [DATA_ACCESS_LOG.md](DATA_ACCESS_LOG.md)。
+
+
 ## 固定輸出
 
 每個run保留run.json（protocol/code/data/model-source指紋）、lr/neural_environment.json、每model/fold atomic JSON checkpoint、衍生OOF CSV、inner tuning／learning curves、summary及paired comparisons。不能只交一張最高分截圖。

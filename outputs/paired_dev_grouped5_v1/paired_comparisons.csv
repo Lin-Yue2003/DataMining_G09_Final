@@ -1,0 +1,7 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+PAIR_ER24,PAIR_TFIDF5000,0.07086614173228346,0.011606748053446124,0.12982003960965324,2000,conditional on existing development OOF; no refit/search correction
+PAIR_ER24_IND,PAIR_TFIDF5000,0.02952755905511811,-0.029423482540426527,0.09284437810108485,2000,conditional on existing development OOF; no refit/search correction
+PAIR_ER24_JOINT,PAIR_TFIDF5000,0.08464566929133858,0.027131782945736434,0.1462986368777158,2000,conditional on existing development OOF; no refit/search correction
+PAIR_ER24_IND,PAIR_ER24,-0.04133858267716536,-0.09551656920077972,0.018038799372939413,2000,conditional on existing development OOF; no refit/search correction
+PAIR_ER24_JOINT,PAIR_ER24,0.013779527559055118,-0.039852299057130405,0.07074870899263785,2000,conditional on existing development OOF; no refit/search correction
+PAIR_TFIDF5000,PAIR_ER24,-0.07086614173228346,-0.12982003960965324,-0.01160674805344636,2000,conditional on existing development OOF; no refit/search correction

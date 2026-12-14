@@ -2,6 +2,16 @@
 
 **只看兩則尚未出現人身攻擊的留言，能否及早找出後續會發生攻擊的對話？** 在開發集上，V5 獨立編碼融合的整體排序分數最高，V4 在相同審查量下找到的正例最多。V6 已完成實驗設計與工程檢查，效果仍待驗證。最後 254 段測試資料維持封存。
 
+## 2018 比較的必要更正（V6.1）
+
+**原文 Table 3 是配對特徵差＋paired Logistic Regression＋leave-one-page-out Accuracy，不能拿我們單段對話的 0.5 Accuracy 或 AP 直接對照。**先前結果僅能支持相對自建 baseline 的改善，尚未證明超過 2018。
+
+- 新增 [2018 評估補正與原方法缺口](docs/PAPER2018_COMPARISON.md)、`configs/paper2018_protocol.json` 和 `cga_pipeline.paper2018`。
+- 原文語用 50 維／Toxicity＋語用 52 維的實際 feature bank **仍缺少**；程式會拒絕用 ER24 假冒原方法。published 61.6%／64.9% 與 reproduced results 分開列。
+- Notebook 新增舊 OOF 的配對排序診斷，及預設關閉的新 paired LR／development LOPO 區塊。獨立預警仍保留 AP／R20，兩種研究問題分表。
+- 有一次舊檔搜尋意外顯示部分保留集前綴與標籤；**未算分，仍禁止模型流程存取**。見 [資料存取紀錄](docs/DATA_ACCESS_LOG.md)，不可再稱研究者完全未見過。
+- 程式指紋已變更，原 V6 跑完的結果只作歷史參考；新預警 run 使用 `development_v6_1`，不可續寫舊 checkpoint。新 paired runs 有獨立協議／模式／指紋。
+
 ## Repo 快速入口
 
 - [資料下載與版本校驗](docs/DATASET.md)：原始 2018 來源、SHA256、development 與測試保管員流程。
@@ -172,7 +182,7 @@ PYTHONPATH=src python -m cga_pipeline.cli summary --run development_v6
 
 ## 統一評估
 
-- 主指標：五外折AP的等權平均；次指標ROC-AUC、R20/P20、accuracy與macro-F1（固定.5）、Brier。
+- 單段預警主指標：五外折AP的等權平均；2018 方法比較另以同協議的 paired Accuracy 為主，見新比較文件。預警次指標ROC-AUC、R20/P20、accuracy與macro-F1（固定.5）、Brier。
 - 每外折按分數降序、conversation_id升序打破同分，取ceil(0.2×n)。202或204段都取41段，合計205段。百分位是排名，不是攻擊機率。
 - 超參數與neural epoch只在三內折選；不得用外折早停、挑最佳seed或事後調閾值。三個seed[42,43,44]都報，主neural結果是三seed機率平均。
 - 候選需完整註冊campaign。相對B2，ΔAP≥.02、R20與合計TP不下降才合格；合格者取AP最高，否則保留B2。這是實用決策門檻，不是統計顯著性檢定。
@@ -203,4 +213,6 @@ PYTHONPATH=src python -m cga_pipeline.cli summary --run development_v6
 
 ## Git repo 整理後檢查
 
-本次 repo 安裝核心／Notebook 需求後，11 項核心測試通過，2 項可選神經測試因本次未安裝 Torch／Transformers 而跳過；16 個 Notebook 程式區塊以 IPython 順序執行，無錯誤。前述 V6 工程證據仍保留其各自原始環境與日期，不當作本次重新執行神經實驗。新增下載器以合成檔驗證 checksum 接受／拒絕及保管員開關；未下載全量原始語料、未讀取或評估封存測試。
+評估補正後共 20 項測試，18 項通過、2 項可選神經測試因未安裝 Torch／Transformers 而跳過；Notebook 的 18 個程式區塊以 IPython 順序執行，無錯誤。既有歷史工程證據保留原始環境與日期，不當作本次重跑的神經實驗。新診斷與 paired refit 僅使用 development；保留集部分意外接觸但未算分，限制見資料存取紀錄。
+
+本次評估補正的實測與尚未完成事項見 [EVALUATION_FIX_RESULTS.md](docs/EVALUATION_FIX_RESULTS.md)。

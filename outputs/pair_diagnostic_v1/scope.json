@@ -1,0 +1,9 @@
+{
+  "scope": "DEVELOPMENT_ONLY_FIVE_FOLD_EXISTING_SCORE_DIAGNOSTIC",
+  "development_conversations": 1016,
+  "pairs": 508,
+  "official_paired_classifier_refit": false,
+  "lopo": false,
+  "directly_comparable_to_paper": false,
+  "predictions_sha256": "26e0278b1e194d0a99762925d84c1140999d9b1b470359fc525b9e2ac74a024c"
+}

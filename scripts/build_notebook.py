@@ -50,7 +50,7 @@ RUN_NEURAL = False
 FREEZE_FOR_FINAL = False
 MATERIALIZE_HOLDOUT = False
 ENABLE_FINAL_TEST = False
-RUN_ID = "development_v6"
+RUN_ID = "development_v6_1"
 LR_MODEL_IDS = ["B0_Word", "B1_ER", "B1R_RegER", "B2_SER", "B3_ERInd",
                 "C1_Request", "C2_RoleTime", "C3_DialogueAll"]
 NEURAL_MODEL_IDS = ["N0_JointFrozen", "N1_JointFT"]
@@ -193,6 +193,26 @@ from cga_pipeline.final_test import evaluate_final
 final_result = evaluate_final(ROOT, FROZEN_DIR, RELEASE_FILE, SEALED_HOLDOUT,
                               FINAL_CONFIRMATION, enabled=ENABLE_FINAL_TEST)
 display(final_result)
+''')
+    md('''## 2018 原文比較補正
+
+先看 docs/PAPER2018_COMPARISON.md。原文是配對特徵差＋paired LR＋LOPO Accuracy；單段 .5 Accuracy 與 AP 都不能直接對照。以下先列 published reference 和舊 OOF 配對排序診斷，兩者不是同協議比較。原 50/52 維 bank 尚未重現；缺少時會明確報錯。''')
+    code('''from cga_pipeline.paper2018 import audit_existing, run_paired
+print("原文 Table3；不是本次重現結果：")
+display(pd.read_csv(ROOT/"references/paper2018_table3.csv"))
+print("508 development pairs；舊獨立分類器的配對排序診斷，未重訓，不是LOPO：")
+display(audit_existing(ROOT))
+''')
+    code('''RUN_PAPER2018_GROUPED5 = False
+RUN_PAPER2018_LOPO = False
+PAPER_MODEL_IDS = ["PAIR_PRAGMATIC50"]  # 原50維尚缺，啟用前必須完成，不能用ER代替
+if RUN_PAPER2018_GROUPED5:
+    display(run_paired(ROOT, "paired_dev_grouped5_v1", "grouped5", PAPER_MODEL_IDS, enabled=True))
+if RUN_PAPER2018_LOPO:
+    display(run_paired(ROOT, "paired_dev_lopo_v1", "lopo", PAPER_MODEL_IDS, enabled=True))
+if not RUN_PAPER2018_GROUPED5 and not RUN_PAPER2018_LOPO:
+    print("SKIPPED: 新paired訓練與LOPO皆關閉。尚無原50/52維方法的實測分數。")
+print("資料存取限制：見 docs/DATA_ACCESS_LOG.md；保留集部分意外接觸但未算分。")
 ''')
     md('''## 交付與寫文章
 

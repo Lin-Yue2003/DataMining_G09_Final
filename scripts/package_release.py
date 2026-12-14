@@ -3,7 +3,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 
 def included(p):
-    return p.is_file() and not p.is_symlink() and not any(part in ['.git','.venv','venv','.ipynb_checkpoints','models','private','__pycache__','tfidf_training_only'] for part in p.relative_to(ROOT).parts) and p.name!='SHA256SUMS.json' and p.suffix not in ['.onnx','.safetensors','.pt','.pyc']
+    return p.is_file() and not p.is_symlink() and not any(part in ['.git','.venv','venv','.ipynb_checkpoints','models','private','__pycache__','tfidf_training_only','paper2018_training_only'] for part in p.relative_to(ROOT).parts) and p.name!='SHA256SUMS.json' and p.suffix not in ['.onnx','.safetensors','.pt','.pyc']
 
 def manifest():
     files=sorted(p for p in ROOT.rglob('*') if included(p));m={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest() for p in files}

@@ -1,0 +1,22 @@
+{
+  "predictions": [
+    {
+      "model": "PAIR_ER24",
+      "pair_id": "603068273.12038.12038|603098444.13856.13856",
+      "group_id": "603068273.12038.12038",
+      "page_id": "10003163",
+      "fold": 0,
+      "y_first_attacks": 1,
+      "prediction": 0,
+      "score_first_attacks": 0.4719823663896288,
+      "correct_credit": 0.0
+    }
+  ],
+  "best_params": {
+    "classifier__C": 1,
+    "select__percentile": 20
+  },
+  "inner_accuracy": 0.6449704142011834,
+  "train_pairs": 507,
+  "test_pairs": 1
+}

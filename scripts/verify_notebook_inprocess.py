@@ -22,7 +22,7 @@ if __name__=='__main__':
         if output.stderr:cell.outputs.append(nbformat.v4.new_output('stream',name='stderr',text=output.stderr))
         for rich in output.outputs:cell.outputs.append(nbformat.v4.new_output('display_data',data=rich.data,metadata=rich.metadata or {}))
         print('executed code cell',idx,flush=True)
-    for name in ['RUN_LR','RUN_NEURAL','FREEZE_FOR_FINAL','MATERIALIZE_HOLDOUT','ENABLE_FINAL_TEST']:assert shell.user_ns[name] is False
+    for name in ['RUN_LR','RUN_NEURAL','FREEZE_FOR_FINAL','MATERIALIZE_HOLDOUT','ENABLE_FINAL_TEST','RUN_PAPER2018_GROUPED5','RUN_PAPER2018_LOPO']:assert shell.user_ns[name] is False
     assert str(shell.user_ns['final_result']).startswith('SKIPPED')
     assert not (ROOT/'private').exists() and not (ROOT/'outputs/final_frozen').exists()
     nb.metadata['execution_verification']={'method':'IPython in-process','reason':'Jupyter TCP/IPC socket binding forbidden by execution environment','real_Jupyter_kernel':False,'Colab_executed':False,'actual_holdout_read':False}

@@ -1,0 +1,22 @@
+{
+  "protocol_id": "CGA-PAIRED-DEVELOPMENT-V1",
+  "scope": "1016 development conversations / 508 matched pairs only; not the full 635-pair paper benchmark",
+  "mode": "lopo",
+  "fingerprint": "f30f1c52aa632471f0c298871bd80db4893e2f7b2f5aa249e154d3f70c97497c",
+  "environment": {
+    "python": "3.12.16",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "packages": {
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "joblib": "1.5.3",
+      "tokenizers": "0.22.2",
+      "onnxruntime": "1.23.2"
+    }
+  },
+  "official_feature_sha256": {},
+  "original_full_benchmark_reproduced": false,
+  "holdout_evaluated": false
+}

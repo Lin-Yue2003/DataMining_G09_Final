@@ -1,5 +1,8 @@
 # CGA-HANDOFF-V6.0 實驗規範
 
+> V6.1 補正：本文件原有 AP／R20／單段 Accuracy 規則屬於獨立預警實驗，不能證明優於 2018。原論文的 paired-classifier 與 LOPO 對照改由 `configs/paper2018_protocol.json` 及 [PAPER2018_COMPARISON.md](PAPER2018_COMPARISON.md) 定義。原 50/52 維特徵尚未重現。保留集資訊狀態另見 [DATA_ACCESS_LOG.md](DATA_ACCESS_LOG.md)。
+
+
 ## 固定任務與資料
 
 只讀原ACL2018 paired corpus的前兩則非section-header留言，依timestamp排序，原檔順序打破同時間。沿用既有clean_text；label是兩則之後任一原註記personal attack。不得用未來文字、後續輪數、未來toxicity、verified、來源page/title、speaker ID、標籤本身作特徵。ID僅用於切分、快取查找、同分排序和稽核。

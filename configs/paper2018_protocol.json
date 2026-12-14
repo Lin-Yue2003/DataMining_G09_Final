@@ -1,0 +1,29 @@
+{
+  "protocol_id": "CGA-PAIRED-DEVELOPMENT-V1",
+  "scope": "1016 development conversations / 508 matched pairs only; not the full 635-pair paper benchmark",
+  "primary": "pooled_pair_accuracy",
+  "pair_orientation": "sort pair_id; alternate clean/attack and attack/clean; y=1 means c0 attacks",
+  "feature_difference": "features(c1) - features(c0)",
+  "outer_modes": ["grouped5", "lopo"],
+  "inner_cv": "StratifiedKFold(3, shuffle=False), matching the official demonstration",
+  "C": [0.0001, 0.001, 0.01, 0.1, 1, 10, 100, 1000],
+  "percentiles": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+  "solver": "liblinear",
+  "random_state": 42,
+  "max_iter": 3000,
+  "jobs": 2,
+  "bootstrap_B": 2000,
+  "bootstrap_seed": 6142,
+  "model_ids": ["PAIR_TFIDF5000", "PAIR_ER24", "PAIR_ER24_IND", "PAIR_ER24_JOINT", "PAIR_PRAGMATIC50", "PAIR_TOXICITY_PRAGMATIC52"],
+  "official_feature_banks": {
+    "PAIR_PRAGMATIC50": {"path": "cache/paper2018_pragmatic50.npz", "dimensions": 50},
+    "PAIR_TOXICITY_PRAGMATIC52": {"path": "cache/paper2018_toxicity_pragmatic52.npz", "dimensions": 52}
+  },
+  "official_notebook": {
+    "url": "https://github.com/CornellNLP/ConvoKit/blob/master/examples/conversations-gone-awry/Conversations_Gone_Awry_Prediction.ipynb",
+    "git_blob_sha": "7ed1960f93c69f8af7b497100ae750cfffe2760b",
+    "warning": "Official demo itself documents feature/parser/version deviations from the 2018 paper. Its pair order is not deterministic; this implementation fixes it."
+  },
+  "full_1270_protocol": "NOT_ENABLED: requires separate preregistration and an explicit decision about the partially exposed, currently unscored holdout",
+  "claim_rule": "No superiority claim against paper numbers from development-only or changed-protocol results. Compare reproduced original methods and candidates on the same population, folds, paired task and tuning budget."
+}

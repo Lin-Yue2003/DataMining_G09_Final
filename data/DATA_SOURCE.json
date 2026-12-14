@@ -6,5 +6,7 @@
   "development_n": 1016,
   "final_test_text_labels_included": false,
   "final_test_n": 254,
-  "custodian_preparation": "Only after concrete freeze/release. See cga_pipeline.custodian; source and test files remain private and are never packaged."
+  "custodian_preparation": "Only after concrete freeze/release. See cga_pipeline.custodian; source and test files remain private and are never packaged.",
+  "researcher_holdout_exposure_status": "PARTIAL_ACCIDENTAL_PREFIX_LABEL_EXPOSURE_UNSCORED",
+  "exposure_log": "docs/DATA_ACCESS_LOG.md"
 }

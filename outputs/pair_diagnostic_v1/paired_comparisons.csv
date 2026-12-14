@@ -1,0 +1,27 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+Reg-ER+Encoder-independent,Word-LR,0.07874015748031496,0.03076045627376426,0.12727272727272726,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Encoder-joint,Word-LR,0.0688976377952756,0.021650365194076766,0.11907339707536543,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Estat,Word-LR,0.0688976377952756,0.01761252446183953,0.11752988047808766,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER,Word-LR,0.0531496062992126,0.007796891710469428,0.0984293556615282,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Etime,Word-LR,0.0531496062992126,0.0038294729932483148,0.10176624074287245,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+S-length,Word-LR,0.051181102362204724,0.003944385673265831,0.09506370557374455,2000,conditional on existing development OOF; no refit/search correction
+V4-S+ER,Word-LR,0.051181102362204724,0.005870554825097847,0.0962671905697446,2000,conditional on existing development OOF; no refit/search correction
+Encoder-joint-LR,Word-LR,0.045275590551181105,-0.007931771293840257,0.10216612780966228,2000,conditional on existing development OOF; no refit/search correction
+Word+ER-LR,Word-LR,0.04133858267716536,-0.0058941996813266714,0.08583107223053892,2000,conditional on existing development OOF; no refit/search correction
+Old-ER,Word-LR,0.04133858267716536,-0.0058941996813266714,0.08583107223053892,2000,conditional on existing development OOF; no refit/search correction
+Word+MiniLM-Weighted-LR,Word-LR,0.03543307086614173,0.0,0.07185912266376336,2000,conditional on existing development OOF; no refit/search correction
+Word+E-LR,Word-LR,0.031496062992125984,-0.015783021759117378,0.07828172364836343,2000,conditional on existing development OOF; no refit/search correction
+Encoder-independent-LR,Word-LR,-0.001968503937007874,-0.05720203709334144,0.05524335943497611,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Encoder-independent,V4-S+ER,0.027559055118110236,-0.007858546168958742,0.06517311608961303,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Encoder-joint,V4-S+ER,0.017716535433070866,-0.01625089032717588,0.05349590037128696,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Estat,V4-S+ER,0.017716535433070866,-0.012025257758978721,0.04724642407864696,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER,V4-S+ER,0.001968503937007874,-0.0137802070229387,0.017928286852589643,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+Etime,V4-S+ER,0.001968503937007874,-0.023860437375745527,0.029013539651837523,2000,conditional on existing development OOF; no refit/search correction
+Reg-ER+S-length,V4-S+ER,0.0,-0.015873015873015872,0.01751229754734364,2000,conditional on existing development OOF; no refit/search correction
+Encoder-joint-LR,V4-S+ER,-0.005905511811023622,-0.059891015634101444,0.050416057584915505,2000,conditional on existing development OOF; no refit/search correction
+Word+ER-LR,V4-S+ER,-0.00984251968503937,-0.022315788384319243,0.0020162308569566627,2000,conditional on existing development OOF; no refit/search correction
+Old-ER,V4-S+ER,-0.00984251968503937,-0.022315788384319243,0.0020162308569566627,2000,conditional on existing development OOF; no refit/search correction
+Word+MiniLM-Weighted-LR,V4-S+ER,-0.015748031496062992,-0.05848525423146908,0.02789251689417991,2000,conditional on existing development OOF; no refit/search correction
+Word+E-LR,V4-S+ER,-0.01968503937007874,-0.052634148848684205,0.011839062740866322,2000,conditional on existing development OOF; no refit/search correction
+Word-LR,V4-S+ER,-0.051181102362204724,-0.0962671905697446,-0.005870554825097849,2000,conditional on existing development OOF; no refit/search correction
+Encoder-independent-LR,V4-S+ER,-0.0531496062992126,-0.1089118542204415,0.0019349959909254271,2000,conditional on existing development OOF; no refit/search correction

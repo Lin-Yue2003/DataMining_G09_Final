@@ -1,0 +1,2 @@
+model,pair_id,group_id,page_id,fold,y_first_attacks,prediction,score_first_attacks,correct_credit
+PAIR_ER24,603068273.12038.12038|603098444.13856.13856,603068273.12038.12038,10003163,0,1,0,0.4719823663896288,0.0
