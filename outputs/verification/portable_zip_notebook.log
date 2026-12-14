@@ -1,0 +1,25 @@
+executed code cell 1
+executed code cell 2
+executed code cell 3
+executed code cell 4
+executed code cell 6
+executed code cell 7
+executed code cell 8
+executed code cell 10
+executed code cell 12
+executed code cell 13
+executed code cell 14
+executed code cell 15
+executed code cell 17
+executed code cell 19
+executed code cell 20
+executed code cell 21
+{
+  "code_cells_executed": 16,
+  "errors": 0,
+  "method": "IPython in-process, no kernel server",
+  "Jupyter_kernel_execution": false,
+  "Colab_execution": false,
+  "all_training_and_test_flags_false": true,
+  "actual_holdout_read_or_evaluated": false
+}

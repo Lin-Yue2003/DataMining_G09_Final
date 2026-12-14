@@ -1,0 +1,16 @@
+{
+  "sha256": "3311b5ba58a36482740527b694791a4a9d4f2b3025e0249b479d60cbf42a3c9b",
+  "input_scope": "first-two development text only; external encoders frozen; no corpus/task adaptation",
+  "features": {
+    "ER": 24,
+    "S": 768,
+    "Ind": 1536,
+    "Joint": 1536
+  },
+  "source_versions": [
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "pair_keys": "sha256 JSON([text1,text2],ensure_ascii=False)"
+}

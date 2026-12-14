@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "new_id": "B0_Word",
+      "historical_id": "Word-LR",
+      "OOF_rows": 1016,
+      "max_absolute_prediction_error": 0.0,
+      "AP": 0.5953890630273012
+    },
+    {
+      "new_id": "B1_ER",
+      "historical_id": "Old-ER",
+      "OOF_rows": 1016,
+      "max_absolute_prediction_error": 0.0,
+      "AP": 0.6383455327478689
+    },
+    {
+      "new_id": "B2_SER",
+      "historical_id": "V4-S+ER",
+      "OOF_rows": 1016,
+      "max_absolute_prediction_error": 0.0,
+      "AP": 0.6419537381908118
+    },
+    {
+      "new_id": "B3_ERInd",
+      "historical_id": "Reg-ER+Encoder-independent",
+      "OOF_rows": 1016,
+      "max_absolute_prediction_error": 0.0,
+      "AP": 0.6490382085338954
+    }
+  ],
+  "all_five_folds": true,
+  "not_final_test": true
+}

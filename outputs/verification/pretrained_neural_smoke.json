@@ -1,0 +1,10 @@
+{
+  "model": "real pinned MiniLM-L6-H384 checkpoint",
+  "synthetic_examples": 4,
+  "epochs_smoke_only": 1,
+  "device": "CPU",
+  "finetuned_encoder_weight_change": 2.0265579223632812e-05,
+  "frozen_encoder_weight_change": 0.0,
+  "full_CGA_neural_campaign_executed": false,
+  "actual_holdout_read": false
+}

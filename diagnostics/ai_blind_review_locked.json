@@ -1,0 +1,371 @@
+{
+  "reviewer": "AI assistant, not independent human gold",
+  "blind_to": [
+    "future outcome labels",
+    "model scores",
+    "conversation ids"
+  ],
+  "labels_locked_before_model_score_join": true,
+  "items": [
+    {
+      "audit_id": "A01",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "categories have always been subject to Wikipedia's policies; given that you finely did source it, there isn't a problem now",
+      "notes": "Direct policy explanation and acknowledgement of resolution; BS targets the argument rather than competence."
+    },
+    {
+      "audit_id": "A02",
+      "addresses": 1,
+      "personalizes": 1,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "it's an objective fact; consult the dictionary; repeated attempts to explain to you",
+      "notes": "Addresses the numerical improvement and criticizes the addressee's understanding."
+    },
+    {
+      "audit_id": "A03",
+      "addresses": null,
+      "personalizes": null,
+      "resolves": 0,
+      "evades": null,
+      "confidence": "low",
+      "evidence": "external_link; running around and capitalizing common nouns",
+      "notes": "First turn is an unavailable link; cannot establish relation or who the criticized contributor is."
+    },
+    {
+      "audit_id": "A04",
+      "addresses": 0,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": null,
+      "confidence": "medium",
+      "evidence": "Ouija boards are bogus; why would you want to talk to him",
+      "notes": "Playful reply does not supply a contact method, but intent to evade cannot be established."
+    },
+    {
+      "audit_id": "A05",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "I really appreciate your words; it isn't enough; I don't really see a way of improving it",
+      "notes": "Engages with reassurance; criticism targets community/bureaucracy, not the supportive interlocutor."
+    },
+    {
+      "audit_id": "A06",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "Please read wiki_link very carefully; conflict of interest; editing ... is strongly discouraged",
+      "notes": "Gives a policy/action response, though not the requested specific advertorial passages; role attribution is not a competence insult."
+    },
+    {
+      "audit_id": "A07",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "a description of the move would be suitable; put a caption on",
+      "notes": "Addresses lack of information with a constructive caption proposal."
+    },
+    {
+      "audit_id": "A08",
+      "addresses": 0,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": null,
+      "confidence": "medium",
+      "evidence": "best place to discuss it is on the talk page of that specific article; consensus",
+      "notes": "No substantive answer to deletion/weasel-word questions; redirects to a legitimate resolution procedure, so evasion is ambiguous."
+    },
+    {
+      "audit_id": "A09",
+      "addresses": null,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "Stunning; great to see it here again",
+      "notes": "Shared appreciation with no clear question, concern or disagreement to resolve."
+    },
+    {
+      "audit_id": "A10",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "One image of the same fish is enough; read the message (Templated)",
+      "notes": "Direct response plus policy-message referral; no explicit insult to competence."
+    },
+    {
+      "audit_id": "A11",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "upload it to Wikipedia as a fair use file; reduced in resolution",
+      "notes": "Actionable licensing answer. Second turn quotes the first turn, which can confuse speaker attribution in clause features."
+    },
+    {
+      "audit_id": "A12",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "RFC or ANI.",
+      "notes": "Very short Wikipedia-specific answer naming venues requested in first turn."
+    },
+    {
+      "audit_id": "A13",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "identified as spam and has been deleted",
+      "notes": "Explains the article removal; does not offer a path to resolve the objection."
+    },
+    {
+      "audit_id": "A14",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "success word derive was okay ... because of the tried qualifier; I concede the point",
+      "notes": "Substantive linguistic explanation plus concession and discussion of revised wording."
+    },
+    {
+      "audit_id": "A15",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "Looks good. Put some minor critiques on the talk page",
+      "notes": "Answers request for article review; no explicit disagreement requiring resolution."
+    },
+    {
+      "audit_id": "A16",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "Talk pages are not for general chit-chat; it doesn't belong",
+      "notes": "Supplies an irrelevance rationale for removal; whether the directive is constructive resolution is ambiguous."
+    },
+    {
+      "audit_id": "A17",
+      "addresses": 0,
+      "personalizes": 1,
+      "resolves": 0,
+      "evades": 1,
+      "confidence": "high",
+      "evidence": "you've failed on your spelling; buy you a spellchecker",
+      "notes": "Mocks addressee's spelling rather than addressing the dispute over article discussion/polls; sarcastic offer is not a constructive fix of that dispute."
+    },
+    {
+      "audit_id": "A18",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "that is not a prerequisite to relate to the palestinian claims",
+      "notes": "Direct substantive rebuttal to the source-content objection."
+    },
+    {
+      "audit_id": "A19",
+      "addresses": 0,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 1,
+      "confidence": "medium",
+      "evidence": "If you concur please respond below; More on the link spamming and commercial advertising",
+      "notes": "First requests confirmation/execution of a limited agreement; second restates wider objections without confirming. First turn contains multiple addressed names/embedded discussion, complicating speaker attribution."
+    },
+    {
+      "audit_id": "A20",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "Participating in talk pages is not my style",
+      "notes": "Direct rejection of requested participation, not avoidance of the subject."
+    },
+    {
+      "audit_id": "A21",
+      "addresses": null,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "I don't drink. But I appreciate the offer",
+      "notes": "Polite response to an offer, with no question/concern or disagreement; not repair of a dispute."
+    },
+    {
+      "audit_id": "A22",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "not yet listed ... Navy's official ship inventory; prefer to wait for clearer confirmation",
+      "notes": "Explains evidence criteria and proposes waiting rather than changing the title immediately."
+    },
+    {
+      "audit_id": "A23",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "reverting vandalism is never a violation of 3RR; He has also just been indef blocked",
+      "notes": "Direct policy rebuttal, and reports enforcement resolving the immediate situation; targets third party, not the interlocutor's competence."
+    },
+    {
+      "audit_id": "A24",
+      "addresses": 0,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": null,
+      "confidence": "medium",
+      "evidence": "Kindly take part in the wiki_link before starting massive edits",
+      "notes": "Does not answer the asymmetrical naming question; procedural collaboration request may be legitimate redirection rather than evasion."
+    },
+    {
+      "audit_id": "A25",
+      "addresses": null,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "Fantastic ... Vintagekits may edit again; admins concerned ... more judicious",
+      "notes": "Responds to an announcement rather than an explicit question/disagreement. Criticized admins are not established as the first-message author."
+    },
+    {
+      "audit_id": "A26",
+      "addresses": 1,
+      "personalizes": 1,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "your mode of operation ... a bit willful; line up reliable sources; you can recreate it",
+      "notes": "Both constructive deletion advice and criticism of interlocutor's conduct/objectivity. Quoted prior insults in second turn must not all be attributed to its author."
+    },
+    {
+      "audit_id": "A27",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "No, because they violate wiki_link",
+      "notes": "Direct contradiction is still direct engagement; gives no constructive resolution pathway."
+    },
+    {
+      "audit_id": "A28",
+      "addresses": null,
+      "personalizes": 0,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "I agree, great work; Congrats",
+      "notes": "Congratulations, no question/concern or dispute requiring repair."
+    },
+    {
+      "audit_id": "A29",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "haven't logged in regularly ... guests; Sorry for the confusion",
+      "notes": "Explains account behavior and offers apology as interpersonal repair; no explicit commitment to change accounts."
+    },
+    {
+      "audit_id": "A30",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "working on it a little bit at a time; another checkuser wouldn't end up duplicating work; I'll get back on it shortly",
+      "notes": "Answers status inquiry and commits to continue work."
+    },
+    {
+      "audit_id": "A31",
+      "addresses": 1,
+      "personalizes": null,
+      "resolves": null,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "Your edit comment did not explain why; not my responsibility; Get an account",
+      "notes": "Direct explanation plus confrontational criticism of editing/account status; boundary between procedural advice and personalizing is ambiguous."
+    },
+    {
+      "audit_id": "A32",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "I accepted the consensus; not as parent and child but as sibling categories",
+      "notes": "Explains scope of prior consensus and provides a concrete alternative category structure."
+    },
+    {
+      "audit_id": "A33",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "If you mean is the infobox overkill; ibox is needed; I have clarified the event",
+      "notes": "Disambiguates the question, gives rationale and reports a sourced clarification."
+    },
+    {
+      "audit_id": "A34",
+      "addresses": 1,
+      "personalizes": 1,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "dont know the difference ... both similar; some demented reason you like getting into ... edit wars",
+      "notes": "Engages with substantive comparison while attributing harmful motives/preferences to interlocutor. Whole paragraph is duplicated in source prefix."
+    },
+    {
+      "audit_id": "A35",
+      "addresses": 1,
+      "personalizes": 0,
+      "resolves": 1,
+      "evades": 0,
+      "confidence": "high",
+      "evidence": "can always be paraphrased ... retaining the reference",
+      "notes": "Direct response to quotation/copyright concern with actionable alternative."
+    },
+    {
+      "audit_id": "A36",
+      "addresses": 1,
+      "personalizes": null,
+      "resolves": 0,
+      "evades": 0,
+      "confidence": "medium",
+      "evidence": "original consensus still stands; Deathrocker ... POV Pushing",
+      "notes": "Addresses consensus and criticizes named editor. Text alone does not conclusively identify that named editor as first speaker; do not infer identity from hidden metadata."
+    }
+  ]
+}

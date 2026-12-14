@@ -1,0 +1,9 @@
+C1_Request fold 0 AP 0.6102
+C2_RoleTime fold 0 AP 0.5977
+C3_DialogueAll fold 0 AP 0.6105
+            model  fold    seconds        AP  ...  reviewed  TP    n  positive
+0      C1_Request     0  12.957626  0.610157  ...        41  29  204       102
+1     C2_RoleTime     0  12.523406  0.597716  ...        41  26  204       102
+2  C3_DialogueAll     0  12.829086  0.610513  ...        41  27  204       102
+
+[3 rows x 14 columns]

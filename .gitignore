@@ -1,0 +1,34 @@
+# Local environments / credentials
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+# Raw corpus, sealed holdout, real release authorization
+private/
+data/raw/
+configs/final_release.json
+configs/*release.local.json
+# Downloaded backbones and derived training cache
+models/
+cache/tfidf_training_only/
+*.onnx
+*.safetensors
+*.pt
+*.joblib
+# Keep shipped engineering evidence; new runs are local until reviewed
+outputs/*
+!outputs/RUN_REGISTER_TEMPLATE.csv
+!outputs/verification/
+!outputs/verification_controls/
+!outputs/verification_candidate_smoke/
+outputs/final_frozen/
+*.partial
+*.zip
+
+# Reconstructed byte-identical bank; versioned part00/part01 are retained
+cache/development_bank.npz

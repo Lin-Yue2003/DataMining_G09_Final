@@ -1,0 +1,5267 @@
+[
+  {
+    "model": "B0_Word",
+    "fold": 0,
+    "selected": {
+      "classifier__C": 0.1
+    },
+    "inner_AP": 0.5868169279652243,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1
+        },
+        "inner_AP": 0.5868169279652243
+      },
+      {
+        "params": {
+          "classifier__C": 1.0
+        },
+        "inner_AP": 0.5816406474973609
+      },
+      {
+        "params": {
+          "classifier__C": 10.0
+        },
+        "inner_AP": 0.5718227932687011
+      }
+    ]
+  },
+  {
+    "model": "B0_Word",
+    "fold": 1,
+    "selected": {
+      "classifier__C": 1.0
+    },
+    "inner_AP": 0.5621233735630055,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1
+        },
+        "inner_AP": 0.5621117872133687
+      },
+      {
+        "params": {
+          "classifier__C": 1.0
+        },
+        "inner_AP": 0.5621233735630055
+      },
+      {
+        "params": {
+          "classifier__C": 10.0
+        },
+        "inner_AP": 0.5574813403703179
+      }
+    ]
+  },
+  {
+    "model": "B0_Word",
+    "fold": 2,
+    "selected": {
+      "classifier__C": 0.1
+    },
+    "inner_AP": 0.5823259639683367,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1
+        },
+        "inner_AP": 0.5823259639683367
+      },
+      {
+        "params": {
+          "classifier__C": 1.0
+        },
+        "inner_AP": 0.5784438069276868
+      },
+      {
+        "params": {
+          "classifier__C": 10.0
+        },
+        "inner_AP": 0.5712134831330097
+      }
+    ]
+  },
+  {
+    "model": "B0_Word",
+    "fold": 3,
+    "selected": {
+      "classifier__C": 0.1
+    },
+    "inner_AP": 0.5634742433300034,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1
+        },
+        "inner_AP": 0.5634742433300034
+      },
+      {
+        "params": {
+          "classifier__C": 1.0
+        },
+        "inner_AP": 0.5573727627575341
+      },
+      {
+        "params": {
+          "classifier__C": 10.0
+        },
+        "inner_AP": 0.5492133033966021
+      }
+    ]
+  },
+  {
+    "model": "B0_Word",
+    "fold": 4,
+    "selected": {
+      "classifier__C": 0.1
+    },
+    "inner_AP": 0.5759371258534439,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1
+        },
+        "inner_AP": 0.5759371258534439
+      },
+      {
+        "params": {
+          "classifier__C": 1.0
+        },
+        "inner_AP": 0.5741759930796061
+      },
+      {
+        "params": {
+          "classifier__C": 10.0
+        },
+        "inner_AP": 0.5654675353817229
+      }
+    ]
+  },
+  {
+    "model": "B1_ER",
+    "fold": 0,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05
+      }
+    },
+    "inner_AP": 0.6589485291249849,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6589485291249849
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6444885155152746
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6425551481718491
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6538630908636768
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6467920653844894
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6477991877155455
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6345583758436831
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6405700566882112
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6396525444717521
+      }
+    ]
+  },
+  {
+    "model": "B1_ER",
+    "fold": 1,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05
+      }
+    },
+    "inner_AP": 0.6194200122362988,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6194200122362988
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6109113811022521
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6066558867672686
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6062358355778376
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.603179187096671
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6053659843070186
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.5820976217026398
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.5853688025597149
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.5878589754326541
+      }
+    ]
+  },
+  {
+    "model": "B1_ER",
+    "fold": 2,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05
+      }
+    },
+    "inner_AP": 0.6330709329103419,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6330709329103419
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6160925690395683
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.609893748778357
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6246103206171717
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6119292933924259
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6149616183730172
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6017585978374197
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6022695897201547
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6030558365163311
+      }
+    ]
+  },
+  {
+    "model": "B1_ER",
+    "fold": 3,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05
+      }
+    },
+    "inner_AP": 0.6315546263572844,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6315546263572844
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6277563773485437
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6171491363882385
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6176701121849696
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6164659182939316
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6043729522292914
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.5924952598764536
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.596892626745979
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.5907907390818875
+      }
+    ]
+  },
+  {
+    "model": "B1_ER",
+    "fold": 4,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05
+      }
+    },
+    "inner_AP": 0.638820169628859,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.638820169628859
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6311795866158917
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6221998961008826
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.6277395125670262
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6222958422892769
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.6107451741541235
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05
+          }
+        },
+        "inner_AP": 0.5992882479986026
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2
+          }
+        },
+        "inner_AP": 0.6006208240796213
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0
+          }
+        },
+        "inner_AP": 0.5930162146337241
+      }
+    ]
+  },
+  {
+    "model": "B2_SER",
+    "fold": 0,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.0
+      }
+    },
+    "inner_AP": 0.6589485291249849,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6589485291249849
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6586860122441416
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6123112813457025
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5778393982308024
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6444885155152746
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.644589714728726
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6464353281806946
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5986385223817338
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6425551481718491
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6433953192842962
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6412833580379852
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.620919446711265
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6538630908636768
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6544775214427764
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6094110158495812
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5634519568236104
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6467920653844894
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.648347819847084
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6304493084756398
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5759103549000172
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6477991877155455
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6470142727561096
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.634970246569703
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5945735965375177
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6345583758436831
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6338636854759351
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5912694296177112
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.55732022292229
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6405700566882112
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6411850282564001
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6110145048043787
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5674285152545814
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6396525444717521
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6416405344622721
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6193927350655689
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5816726387485143
+      }
+    ]
+  },
+  {
+    "model": "B2_SER",
+    "fold": 1,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.625303137587478,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6194200122362988
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.625303137587478
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6083416862442154
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5771068643377468
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6109113811022521
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6116797952762273
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6179077589316783
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5886353738333963
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6066558867672686
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6063960044643754
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6125364862538253
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5970042683543816
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6062358355778376
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6101771947524336
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5981776492151626
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5601444087101659
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.603179187096671
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6069294046269703
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6067193887759722
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5680239294585078
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6053659843070186
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6070757116652233
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6059970390496953
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5790597626012178
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5820976217026398
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5880454852895967
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5861813574374967
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5554460128680762
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5853688025597149
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5924076507054011
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5927772001504562
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5613630438116629
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5879035325150681
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5933598834781525
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5910913090188927
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5714914490464774
+      }
+    ]
+  },
+  {
+    "model": "B2_SER",
+    "fold": 2,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6382512941772611,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6330709329103419
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6382512941772611
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6051538555459998
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5728674416289118
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6160925690395683
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6156698458684905
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6239970167386394
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5872488029170438
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.609893748778357
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6096113779616085
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6141020349595182
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5973240108137938
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6246103206171717
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6291674415812295
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6021416261510503
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5614517532377171
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6119292933924259
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6160581532762628
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.607680940070724
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5674827413847365
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6149616183730172
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6170875470934397
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6125161860324347
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5694121991296297
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6017585978374197
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.609889367824331
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5875856003696409
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.558974948718066
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6022695897201547
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6065616771667551
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5895256458969254
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5595792631996966
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6030933433042024
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6055784066188047
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5890498254352264
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5638042015691273
+      }
+    ]
+  },
+  {
+    "model": "B2_SER",
+    "fold": 3,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6334197492103554,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6315546263572844
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6334197492103554
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6042721252613887
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5573763569170217
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6277563773485437
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6274934913215972
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6297471038245401
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5712705101748713
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6171491363882385
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6172110222731509
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6157256474972868
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5871436615358013
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6176701121849696
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.61972876026444
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5879119546997553
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5384906626600511
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6164659182939316
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6163150842112968
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6022792274941163
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5471530678506731
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6043729522292914
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6031127469352998
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5904122992099055
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5516548031889809
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5924952598764536
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5941206368709345
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5613567811583727
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5335242625590674
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.596892626745979
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5963901727380839
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.570157828215363
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5391970163709909
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5907851181950406
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5890435300088418
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5689360980713117
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5404019285364049
+      }
+    ]
+  },
+  {
+    "model": "B2_SER",
+    "fold": 4,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.0
+      }
+    },
+    "inner_AP": 0.638820169628859,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.638820169628859
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6361091066796222
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5965644978345972
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5770940762707119
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6311795866158917
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6300907733366158
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6281900919510753
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5903677715968576
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6221998961008826
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6222034403140503
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6197759168305197
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.6008364010385759
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6277395125670262
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6232540882901583
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5948849251663507
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5644925919837666
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6222958422892769
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6234352834756964
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.610163606669971
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5797260616084836
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6107451741541235
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6101110573180683
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6020893273238562
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5800054228682726
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5992882479986026
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6057557113187204
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5922901920636517
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5608849680448929
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6006208240796213
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6013867395653111
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5961628747171152
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5737840531917217
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5930162146337241
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5946558889078258
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5901897552020418
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.573667251655395
+      }
+    ]
+  },
+  {
+    "model": "B3_ERInd",
+    "fold": 0,
+    "selected": {
+      "classifier__C": 0.01,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6778622362478348,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5981271104132604
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.616177772233173
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5873407133219599
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.659834700538268
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6777419874798859
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5995276117782371
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6465491742324029
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6492801304099234
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6731608970699998
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5981979770906217
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.616965176229468
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5909081434543425
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6593900712753654
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6778622362478348
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6039229902179281
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6454098475630865
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6488935673383017
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6736223502490005
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5979783992489223
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6193393353214124
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.599080116234732
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6589485291249849
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6766988555926742
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6248937066129452
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6444885155152746
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6508534593466943
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6733911460471821
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5910865590443722
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6162459073407018
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6054012695591692
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6538630908636768
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6654193079586862
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6435428721282762
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6467920653844894
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6593241179407288
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6577189020249248
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5805118845417933
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.599832942654851
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5857955767691011
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6345583758436831
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6427609790012699
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6218618088647946
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6405700566882112
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6497429431537943
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6345504123758451
+      }
+    ]
+  },
+  {
+    "model": "B3_ERInd",
+    "fold": 1,
+    "selected": {
+      "classifier__C": 0.001,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6267449448811687,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.567119527456264
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5746630332226607
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5553966136107876
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6210550435319958
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6267449448811687
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5642899362817808
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6157053726232047
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6161921585696019
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6247203077456175
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5671651634857703
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5746087027636927
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5580720052504904
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6208984564796477
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6265536214705404
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.568057920367511
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6155030897089365
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6154606911631662
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6239515820910618
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5673424227245228
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.576035137606086
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5609196299356051
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6194200122362988
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6245234441818895
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5798110288557856
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6109113811022521
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6144692333241933
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6207746504632484
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5676026172144565
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5715184063344979
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5767220901804263
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6062358355778376
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6120352097428986
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6014221216749656
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.603179187096671
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6087214848594037
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6104597408453677
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5610172566043455
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5650500851388657
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5671849754431719
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5820976217026398
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5867275545180256
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5833729864945479
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5853688025597149
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5889604253800736
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5902533743399038
+      }
+    ]
+  },
+  {
+    "model": "B3_ERInd",
+    "fold": 2,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6378902049326186,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5905311818127589
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5932757214960082
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5676017289688757
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6329956235274035
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6375747390768621
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5819253437907728
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6175330038495364
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6191938690562485
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6321185792940787
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5905478239798951
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5931503816367693
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5680203333428927
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6328376049458448
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6371950944918244
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5851792124119356
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6173098683816228
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6201181953695034
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6310148649334745
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5906595107498356
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5934440174567
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5801671759372994
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6330709329103419
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6378902049326186
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6056323030015506
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6160925690395683
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6183621989616299
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6313884419059809
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5859133181129769
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.592248874573256
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.601959383655869
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6246103206171717
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6299599714238514
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6268050744931268
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6119292933924259
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6182569753263366
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6311663122761276
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5747863742888882
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5828391275522221
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5883728084098415
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6017585978374197
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6075076869095363
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6101372987700454
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6022695897201547
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.609377509239296
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6153309982701073
+      }
+    ]
+  },
+  {
+    "model": "B3_ERInd",
+    "fold": 3,
+    "selected": {
+      "classifier__C": 0.01,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.2,
+        "semantic": 1.0
+      }
+    },
+    "inner_AP": 0.6461071359932923,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5744187761667141
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5914099384920716
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5712804194338629
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6329386042768256
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6432457511272471
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5861936731845744
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6286710195378556
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6299083971296043
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6454329735122513
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5743466123263942
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5915072882417157
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5723574639967212
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6328942595234118
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6430787661834675
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5882800716559675
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6286115074551902
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6307106711187809
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6461071359932923
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5735016519611918
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5911288298526934
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5781065449176488
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6315546263572844
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6425779414249061
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6053758893628137
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6277563773485437
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6306522083613524
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6460746245872989
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5682022032507247
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5830485069751635
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5771372252087
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6176701121849696
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6293928536485839
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6139888337506851
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6164659182939316
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6229683288595238
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6306841883558998
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5539045347741239
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5628502133570036
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5658233960389117
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5924952598764536
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5987454073708793
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5901255206895261
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.596892626745979
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6037117423719304
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6011707390807876
+      }
+    ]
+  },
+  {
+    "model": "B3_ERInd",
+    "fold": 4,
+    "selected": {
+      "classifier__C": 0.001,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.2,
+        "semantic": 1.0
+      }
+    },
+    "inner_AP": 0.6429108673375633,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5827510505577339
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5919106952588074
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5613943125263301
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6396704141885521
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.640761024590215
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5775214140052368
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6347473241298974
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6364073560318847
+      },
+      {
+        "params": {
+          "classifier__C": 0.001,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6429108673375633
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5828033256170031
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5921691358146042
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5638182298489672
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6397628645455281
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6409144941914761
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5811552515472255
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.634130027535535
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6365671086171337
+      },
+      {
+        "params": {
+          "classifier__C": 0.01,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6419491436072668
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5820752429727547
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.5916096474097509
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5757977016691995
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.638820169628859
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6411143568114398
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5995271964791188
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6311795866158917
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6326976822728394
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6369614855127751
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5817078490020887
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.590951260303128
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.598918588753889
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6277395125670262
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6344531823093947
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.627904982550274
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6222958422892769
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6263193184641981
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6298421614392185
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.572125389848012
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.580714986415991
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.01,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6039869041745345
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.5992882479986026
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6040890225038462
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.620932845689807
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6006208240796213
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6055724275667044
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6177982624743027
+      }
+    ]
+  }
+]

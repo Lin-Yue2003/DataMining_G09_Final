@@ -1,0 +1,21 @@
+{
+  "actual_254_holdout_materialized": false,
+  "actual_254_holdout_read_or_evaluated": false,
+  "historical_controls_reproduced": 4,
+  "historical_control_outer_fits": 20,
+  "new_proxy_smoke_outer_folds": [
+    0
+  ],
+  "new_proxy_complete_campaign": false,
+  "new_neural_full_CGA_campaign": false,
+  "new_neural_real_pretrained_smoke": "4 synthetic examples, one epoch, CPU",
+  "test_gate_validation": "synthetic fixtures only",
+  "notebook_execution": "IPython cell-by-cell, Jupyter TCP/IPC binding unavailable; not Colab execution",
+  "known_limitations": [
+    "Full GPU campaign not executed",
+    "No test data in release",
+    "Independent human relationship annotations pending"
+  ],
+  "unit_tests_passed": 12,
+  "portable_zip_default_notebook_verified": true
+}

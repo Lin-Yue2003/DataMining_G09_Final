@@ -1,0 +1,25 @@
+{
+  "repository": "cross-encoder/nli-deberta-v3-xsmall",
+  "revision": "a150876415327c80daeff35ca6f68f5ed8cf5c24",
+  "precision": "FP32",
+  "files": [
+    {
+      "name": "onnx/model.onnx",
+      "url": "https://huggingface.co/cross-encoder/nli-deberta-v3-xsmall/resolve/a150876415327c80daeff35ca6f68f5ed8cf5c24/onnx/model.onnx",
+      "bytes": 284200859,
+      "sha256": "7105da41f625c42eca24e9465ec99150d02a80e644659d7a1daa93a6357155d4"
+    },
+    {
+      "name": "tokenizer.json",
+      "url": "https://huggingface.co/cross-encoder/nli-deberta-v3-xsmall/resolve/a150876415327c80daeff35ca6f68f5ed8cf5c24/tokenizer.json",
+      "bytes": 8656624,
+      "sha256": "5124ef2ead1a10a717703bc436de7f353da76d6340e4587719b42b1693707964"
+    },
+    {
+      "name": "config.json",
+      "url": "https://huggingface.co/cross-encoder/nli-deberta-v3-xsmall/resolve/a150876415327c80daeff35ca6f68f5ed8cf5c24/config.json",
+      "bytes": 1053,
+      "sha256": "8d9f07bf7ba54a6fc3b1962483056f94c39dcf188db4cf61843e1c88f94b2342"
+    }
+  ]
+}

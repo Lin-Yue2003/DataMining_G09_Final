@@ -1,0 +1,10 @@
+{
+  "repository_dataset": "Original ACL2018 paired Conversations Gone Awry corpus; do not substitute expanded modern corpus",
+  "url": "https://zissou.infosci.cornell.edu/socialkit/datasets/conversations-gone-awry-corpus/paired_conversations.json",
+  "sha256": "9318b834453bc9469cf028d299b8fb8bce2b310c7567eca21ec982d25bb58303",
+  "development_text_labels_included": true,
+  "development_n": 1016,
+  "final_test_text_labels_included": false,
+  "final_test_n": 254,
+  "custodian_preparation": "Only after concrete freeze/release. See cga_pipeline.custodian; source and test files remain private and are never packaged."
+}

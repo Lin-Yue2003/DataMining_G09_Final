@@ -1,0 +1,12 @@
+{
+  "core_tests_passed": 11,
+  "optional_neural_tests_skipped": 2,
+  "reason": "Torch/Transformers not installed for repository packaging check",
+  "notebook_code_cells_executed": 16,
+  "notebook_method": "IPython in-process",
+  "new_download_script_synthetic_checksum_and_gate_passed": true,
+  "actual_holdout_opened_or_evaluated": false,
+  "original_corpus_downloaded": false,
+  "scientific_src_and_protocol_changed": false,
+  "split_cache_restore_checksum_and_corruption_rejection": true
+}

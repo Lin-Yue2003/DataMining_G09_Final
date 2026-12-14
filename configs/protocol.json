@@ -1,0 +1,291 @@
+{
+  "protocol_id": "CGA-HANDOFF-V6.0",
+  "data": {
+    "source": "original ACL2018 paired corpus, 1270 conversations",
+    "development_n": 1016,
+    "locked_test_n": 254,
+    "input_columns": [
+      "text1",
+      "text2"
+    ],
+    "sha256": {
+      "data/cv_folds.csv": "a6028bbf7a4128924620d039cddccba179c84d8aa5149630c037963146d985e7",
+      "data/examples.jsonl": "8aee3b9cce774882b7f8ba1e4a67b66e4466e1ba1f8b40ca28421e42d5280cac",
+      "data/split_manifest.csv": "1fc01c65d074f23e8d54b47a500823f376c62eb9debe4b52dba1f730b8b13b45"
+    }
+  },
+  "evaluation": {
+    "primary": "mean_outer_fold_AP",
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "inner_seed_base": 142,
+    "final_inner_seed": 6142,
+    "review_budget": 0.2,
+    "classification_threshold": 0.5,
+    "bootstrap_B": 2000,
+    "bootstrap_seed": 6142
+  },
+  "runtime": {
+    "jobs": 2
+  },
+  "models": {
+    "B0_Word": {
+      "family": "lr",
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "status": "historical_control"
+    },
+    "B1_ER": {
+      "family": "lr",
+      "layers": true,
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.05,
+        0.2,
+        1.0
+      ],
+      "status": "historical_control"
+    },
+    "B1R_RegER": {
+      "family": "lr",
+      "layers": true,
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "status": "matched_regularization_control"
+    },
+    "B2_SER": {
+      "family": "lr",
+      "layers": true,
+      "semantic": "S",
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.05,
+        0.2,
+        1.0
+      ],
+      "semantic_weights": [
+        0.0,
+        0.25,
+        1.0,
+        4.0
+      ],
+      "status": "historical_review_budget_anchor"
+    },
+    "B3_ERInd": {
+      "family": "lr",
+      "layers": true,
+      "semantic": "Ind",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "semantic_weights": [
+        0.0,
+        0.25,
+        1.0
+      ],
+      "status": "historical_AP_anchor"
+    },
+    "B4_ERJoint": {
+      "family": "lr",
+      "layers": true,
+      "semantic": "Joint",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "semantic_weights": [
+        0.0,
+        0.25,
+        1.0
+      ],
+      "status": "optional_historical_diagnostic"
+    },
+    "C1_Request": {
+      "family": "lr",
+      "layers": true,
+      "proxy": "request",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "status": "NEW_unvalidated"
+    },
+    "C2_RoleTime": {
+      "family": "lr",
+      "layers": true,
+      "proxy": "role",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "status": "NEW_unvalidated"
+    },
+    "C3_DialogueAll": {
+      "family": "lr",
+      "layers": true,
+      "proxy": "all",
+      "C": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "layer_weights": [
+        0.01,
+        0.05,
+        0.2
+      ],
+      "status": "NEW_unvalidated"
+    },
+    "N0_JointFrozen": {
+      "family": "neural",
+      "train_encoder": false,
+      "status": "NEW_matched_frozen_control"
+    },
+    "N1_JointFT": {
+      "family": "neural",
+      "train_encoder": true,
+      "status": "NEW_unvalidated"
+    }
+  },
+  "campaign": {
+    "required_models": [
+      "B0_Word",
+      "B1_ER",
+      "B1R_RegER",
+      "B2_SER",
+      "B3_ERInd",
+      "C1_Request",
+      "C2_RoleTime",
+      "C3_DialogueAll",
+      "N0_JointFrozen",
+      "N1_JointFT"
+    ],
+    "optional_models": [
+      "B4_ERJoint"
+    ]
+  },
+  "neural": {
+    "repository": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "epochs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "batch_size": 16,
+    "encoder_lr": 2e-05,
+    "head_lr": 0.001,
+    "weight_decay": 0.01,
+    "clip_grad_norm": 1.0,
+    "head_dropout": 0.1,
+    "encoder_dropout_enabled": false,
+    "max_total_content_tokens": 509,
+    "hidden_size": 384,
+    "representation": "joint two-turn content means/L2, concat h1 h2 absdiff product",
+    "precision": "FP32",
+    "schedule": "constant learning rate, no warmup",
+    "require_cuda_for_full_training": true,
+    "ensemble": "mean sigmoid probability across ALL 3 seeds; no seed selection",
+    "micro_batch_size": 8,
+    "accumulation_steps": 2
+  },
+  "selection": {
+    "fallback": "B2_SER",
+    "min_AP_gain": 0.02,
+    "R20_must_not_decrease": true,
+    "review_TP_must_not_decrease": true,
+    "tie_AP_tolerance": 1e-06,
+    "complexity_order": [
+      "B0_Word",
+      "B1_ER",
+      "B1R_RegER",
+      "B2_SER",
+      "B3_ERInd",
+      "B4_ERJoint",
+      "C1_Request",
+      "C2_RoleTime",
+      "C3_DialogueAll",
+      "N0_JointFrozen",
+      "N1_JointFT"
+    ]
+  },
+  "final_test": {
+    "policy": "LOCKED_BY_DEFAULT",
+    "base_panel": [
+      "B0_Word",
+      "B1_ER",
+      "B2_SER",
+      "B3_ERInd"
+    ],
+    "add_champion": true,
+    "add_neural_frozen_control_if_neural_champion": true,
+    "consume_once": true,
+    "confirmation_phrase": "I_CONFIRM_FROZEN_PROTOCOL_AND_ONE_SHOT_TEST",
+    "ci": "single heldout-set group bootstrap, not mean of 5 folds",
+    "budget_n_expected": 51
+  }
+}

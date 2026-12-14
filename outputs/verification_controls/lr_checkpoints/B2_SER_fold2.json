@@ -1,0 +1,2451 @@
+{
+  "metric": {
+    "model": "B2_SER",
+    "fold": 2,
+    "seconds": 14.255369922,
+    "AP": 0.6291887523995587,
+    "ROC_AUC": 0.6328791294971081,
+    "accuracy": 0.6188118811881188,
+    "macro_F1": 0.6154093415424178,
+    "Brier": 0.24543739640818868,
+    "recall_at_20pct": 0.24752475247524752,
+    "precision_at_20pct": 0.6097560975609756,
+    "reviewed": 41,
+    "TP": 25,
+    "n": 202,
+    "positive": 101
+  },
+  "predictions": [
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "102964652.2026.2026",
+      "group_id": "102964652.2026.2026",
+      "pair_id": "102964652.2026.2026|103587368.2010.2010",
+      "y": 1,
+      "score": 0.5068431557692996,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "103587368.2010.2010",
+      "group_id": "102964652.2026.2026",
+      "pair_id": "102964652.2026.2026|103587368.2010.2010",
+      "y": 0,
+      "score": 0.46494836628475567,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "104887604.5394.5394",
+      "group_id": "104887604.5394.5394",
+      "pair_id": "104887604.5394.5394|105983711.6035.6035",
+      "y": 0,
+      "score": 0.48004968044165225,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "105983711.6035.6035",
+      "group_id": "104887604.5394.5394",
+      "pair_id": "104887604.5394.5394|105983711.6035.6035",
+      "y": 1,
+      "score": 0.4844773635884262,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "109376539.2407.2407",
+      "group_id": "109376539.2407.2407",
+      "pair_id": "109376539.2407.2407|115398974.2304.2304",
+      "y": 1,
+      "score": 0.49728713767357174,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "115398974.2304.2304",
+      "group_id": "109376539.2407.2407",
+      "pair_id": "109376539.2407.2407|115398974.2304.2304",
+      "y": 0,
+      "score": 0.49885141627874957,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "119685468.7818.7808",
+      "group_id": "119685468.7818.7808",
+      "pair_id": "119685468.7818.7808|120051909.8801.8801",
+      "y": 0,
+      "score": 0.479979611622479,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "120051909.8801.8801",
+      "group_id": "119685468.7818.7808",
+      "pair_id": "119685468.7818.7808|120051909.8801.8801",
+      "y": 1,
+      "score": 0.5250536958954943,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "131670830.3476.3476",
+      "group_id": "131670830.3476.3476",
+      "pair_id": "131670830.3476.3476|132026400.5805.5805",
+      "y": 1,
+      "score": 0.4919849299314669,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "132026400.5805.5805",
+      "group_id": "131670830.3476.3476",
+      "pair_id": "131670830.3476.3476|132026400.5805.5805",
+      "y": 0,
+      "score": 0.4739565817680969,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "135696672.6100.6100",
+      "group_id": "135696672.6100.6100",
+      "pair_id": "135696672.6100.6100|155350692.6026.6026",
+      "y": 1,
+      "score": 0.5311247976475932,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "13760425.74698.74698",
+      "group_id": "13760425.74698.74698",
+      "pair_id": "13760425.74698.74698|13768808.75261.75261",
+      "y": 0,
+      "score": 0.48975055754819574,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "13768808.75261.75261",
+      "group_id": "13760425.74698.74698",
+      "pair_id": "13760425.74698.74698|13768808.75261.75261",
+      "y": 1,
+      "score": 0.5032819431582363,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "138057937.1328.1328",
+      "group_id": "138057937.1328.1328",
+      "pair_id": "138057937.1328.1328|159674239.677.485",
+      "y": 0,
+      "score": 0.4988530544936119,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "140681796.722.722",
+      "group_id": "140681796.722.722",
+      "pair_id": "140681796.722.722|142361312.144.144",
+      "y": 0,
+      "score": 0.5231045501985268,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "140863290.3931.3931",
+      "group_id": "140863290.3931.3931",
+      "pair_id": "140863290.3931.3931|66802637.1258.1258",
+      "y": 0,
+      "score": 0.4872254386738626,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "142361312.144.144",
+      "group_id": "140681796.722.722",
+      "pair_id": "140681796.722.722|142361312.144.144",
+      "y": 1,
+      "score": 0.5605587210000559,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "148422557.5277.5277",
+      "group_id": "148422557.5277.5277",
+      "pair_id": "148422557.5277.5277|155594817.13941.13941",
+      "y": 0,
+      "score": 0.49878289228345773,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "148967497.9388.9388",
+      "group_id": "148967497.9388.9388",
+      "pair_id": "148967497.9388.9388|151766668.575.575",
+      "y": 0,
+      "score": 0.4706191584295414,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "151740907.15404.15404",
+      "group_id": "151740907.15404.15404",
+      "pair_id": "151740907.15404.15404|52609372.5998.5998",
+      "y": 1,
+      "score": 0.48762387586633094,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "151766668.575.575",
+      "group_id": "148967497.9388.9388",
+      "pair_id": "148967497.9388.9388|151766668.575.575",
+      "y": 1,
+      "score": 0.49924982480104757,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "155350692.6026.6026",
+      "group_id": "135696672.6100.6100",
+      "pair_id": "135696672.6100.6100|155350692.6026.6026",
+      "y": 0,
+      "score": 0.5162106240439253,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "155594817.13941.13941",
+      "group_id": "148422557.5277.5277",
+      "pair_id": "148422557.5277.5277|155594817.13941.13941",
+      "y": 1,
+      "score": 0.5022757625267533,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "155594817.14064.14064",
+      "group_id": "148422557.5277.5277",
+      "pair_id": "155594817.14064.14064|155716783.14696.14696",
+      "y": 1,
+      "score": 0.48274055746010297,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "155716783.14696.14696",
+      "group_id": "148422557.5277.5277",
+      "pair_id": "155594817.14064.14064|155716783.14696.14696",
+      "y": 0,
+      "score": 0.4769979315245411,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "15832773.3019.3019",
+      "group_id": "15832773.3019.3019",
+      "pair_id": "15832773.3019.3019|15835089.3408.3408",
+      "y": 1,
+      "score": 0.5114646228994518,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "15835089.3408.3408",
+      "group_id": "15832773.3019.3019",
+      "pair_id": "15832773.3019.3019|15835089.3408.3408",
+      "y": 0,
+      "score": 0.4852195109242011,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "158507313.5881.5881",
+      "group_id": "158507313.5881.5881",
+      "pair_id": "158507313.5881.5881|229739329.116.116",
+      "y": 1,
+      "score": 0.5060522919385216,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "159674239.677.485",
+      "group_id": "138057937.1328.1328",
+      "pair_id": "138057937.1328.1328|159674239.677.485",
+      "y": 1,
+      "score": 0.48785116847315035,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "160715023.3306.3306",
+      "group_id": "160715023.3306.3306",
+      "pair_id": "160715023.3306.3306|175720120.3708.3708",
+      "y": 1,
+      "score": 0.5389986266247399,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "162766001.2409.2409",
+      "group_id": "162766001.2409.2409",
+      "pair_id": "162766001.2409.2409|168899245.6840.6840",
+      "y": 1,
+      "score": 0.5273770172619543,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "166882643.4224.4224",
+      "group_id": "166882643.4224.4224",
+      "pair_id": "166882643.4224.4224|174748397.4667.4667",
+      "y": 1,
+      "score": 0.5053061150206009,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "168037626.2717.2717",
+      "group_id": "168037626.2717.2717",
+      "pair_id": "168037626.2717.2717|168710659.62.62",
+      "y": 1,
+      "score": 0.48504236679111157,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "168710659.62.62",
+      "group_id": "168037626.2717.2717",
+      "pair_id": "168037626.2717.2717|168710659.62.62",
+      "y": 0,
+      "score": 0.5018749286002134,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "168899245.6840.6840",
+      "group_id": "162766001.2409.2409",
+      "pair_id": "162766001.2409.2409|168899245.6840.6840",
+      "y": 0,
+      "score": 0.4773328168347394,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "174748397.4667.4667",
+      "group_id": "166882643.4224.4224",
+      "pair_id": "166882643.4224.4224|174748397.4667.4667",
+      "y": 0,
+      "score": 0.49864214156855924,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "175543533.9096.9096",
+      "group_id": "175543533.9096.9096",
+      "pair_id": "175543533.9096.9096|204194977.6271.6271",
+      "y": 1,
+      "score": 0.5734345705083236,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "175720120.3708.3708",
+      "group_id": "160715023.3306.3306",
+      "pair_id": "160715023.3306.3306|175720120.3708.3708",
+      "y": 0,
+      "score": 0.48792898206932195,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "176187691.13668.13668",
+      "group_id": "176187691.13668.13668",
+      "pair_id": "176187691.13668.13668|176567566.14408.14408",
+      "y": 0,
+      "score": 0.5037399607460066,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "176567566.14408.14408",
+      "group_id": "176187691.13668.13668",
+      "pair_id": "176187691.13668.13668|176567566.14408.14408",
+      "y": 1,
+      "score": 0.5135365686080317,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "181354148.10893.10893",
+      "group_id": "181354148.10893.10893",
+      "pair_id": "181354148.10893.10893|181355177.11047.11047",
+      "y": 0,
+      "score": 0.45003229425623315,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "181355177.11047.11047",
+      "group_id": "181354148.10893.10893",
+      "pair_id": "181354148.10893.10893|181355177.11047.11047",
+      "y": 1,
+      "score": 0.5127999561599123,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "184657238.8439.8439",
+      "group_id": "184657238.8439.8439",
+      "pair_id": "184657238.8439.8439|188493057.9027.9027",
+      "y": 1,
+      "score": 0.5119370194766462,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "188051991.7650.7650",
+      "group_id": "188051991.7650.7650",
+      "pair_id": "188051991.7650.7650|191077294.9889.9889",
+      "y": 1,
+      "score": 0.489934871854636,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "188493057.9027.9027",
+      "group_id": "184657238.8439.8439",
+      "pair_id": "184657238.8439.8439|188493057.9027.9027",
+      "y": 0,
+      "score": 0.4942671442995801,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "191077294.9889.9889",
+      "group_id": "188051991.7650.7650",
+      "pair_id": "188051991.7650.7650|191077294.9889.9889",
+      "y": 0,
+      "score": 0.4920113234656419,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "193002106.7341.7341",
+      "group_id": "193002106.7341.7341",
+      "pair_id": "193002106.7341.7341|193565323.8199.8199",
+      "y": 1,
+      "score": 0.544546151542866,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "193036159.16812.16812",
+      "group_id": "193036159.16812.16812",
+      "pair_id": "193036159.16812.16812|194329616.40576.40576",
+      "y": 0,
+      "score": 0.4770321878042119,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "193565323.8199.8199",
+      "group_id": "193002106.7341.7341",
+      "pair_id": "193002106.7341.7341|193565323.8199.8199",
+      "y": 0,
+      "score": 0.48117532079938446,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "193641946.19885.19885",
+      "group_id": "193641946.19885.19885",
+      "pair_id": "193641946.19885.19885|348829120.23977.23977",
+      "y": 0,
+      "score": 0.480831083696792,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "194231477.9130.9130",
+      "group_id": "194231477.9130.9130",
+      "pair_id": "194231477.9130.9130|194531796.10099.10099",
+      "y": 1,
+      "score": 0.47928501441308435,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "194329616.40576.40576",
+      "group_id": "193036159.16812.16812",
+      "pair_id": "193036159.16812.16812|194329616.40576.40576",
+      "y": 1,
+      "score": 0.47466151950251234,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "194531796.10099.10099",
+      "group_id": "194231477.9130.9130",
+      "pair_id": "194231477.9130.9130|194531796.10099.10099",
+      "y": 0,
+      "score": 0.48022053161223033,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "200053269.20798.20798",
+      "group_id": "193002106.7341.7341",
+      "pair_id": "200053269.20798.20798|200248222.21224.21224",
+      "y": 0,
+      "score": 0.4980501189288077,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "200248222.21224.21224",
+      "group_id": "193002106.7341.7341",
+      "pair_id": "200053269.20798.20798|200248222.21224.21224",
+      "y": 1,
+      "score": 0.4802209746596401,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "204194977.6271.6271",
+      "group_id": "175543533.9096.9096",
+      "pair_id": "175543533.9096.9096|204194977.6271.6271",
+      "y": 0,
+      "score": 0.542910752099737,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "210775268.9216.9216",
+      "group_id": "210775268.9216.9216",
+      "pair_id": "210775268.9216.9216|212972641.10441.10441",
+      "y": 1,
+      "score": 0.5000584657363693,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "21203243.49.2",
+      "group_id": "21203243.49.2",
+      "pair_id": "21203243.49.2|21267717.3144.3144",
+      "y": 1,
+      "score": 0.5157251543707149,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "21267717.3144.3144",
+      "group_id": "21203243.49.2",
+      "pair_id": "21203243.49.2|21267717.3144.3144",
+      "y": 0,
+      "score": 0.5025784530202461,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "212972641.10441.10441",
+      "group_id": "210775268.9216.9216",
+      "pair_id": "210775268.9216.9216|212972641.10441.10441",
+      "y": 0,
+      "score": 0.49222064374078817,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "213054683.78816.78816",
+      "group_id": "213054683.78816.78816",
+      "pair_id": "213054683.78816.78816|213448366.79999.79999",
+      "y": 0,
+      "score": 0.4814284161423449,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "213448366.79999.79999",
+      "group_id": "213054683.78816.78816",
+      "pair_id": "213054683.78816.78816|213448366.79999.79999",
+      "y": 1,
+      "score": 0.552521091583814,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "216690978.0.0",
+      "group_id": "216690978.0.0",
+      "pair_id": "216690978.0.0|234155672.12588.12588",
+      "y": 1,
+      "score": 0.5221143274244499,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "224461507.7014.7014",
+      "group_id": "224461507.7014.7014",
+      "pair_id": "224461507.7014.7014|270629203.4318.4318",
+      "y": 1,
+      "score": 0.5234945346885096,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "227464067.1920.1920",
+      "group_id": "227464067.1920.1920",
+      "pair_id": "227464067.1920.1920|229535222.2292.2292",
+      "y": 0,
+      "score": 0.5164965387691117,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "229535222.2292.2292",
+      "group_id": "227464067.1920.1920",
+      "pair_id": "227464067.1920.1920|229535222.2292.2292",
+      "y": 1,
+      "score": 0.5339567762057992,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "229739329.116.116",
+      "group_id": "158507313.5881.5881",
+      "pair_id": "158507313.5881.5881|229739329.116.116",
+      "y": 0,
+      "score": 0.4873502382103787,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "234155672.12588.12588",
+      "group_id": "216690978.0.0",
+      "pair_id": "216690978.0.0|234155672.12588.12588",
+      "y": 0,
+      "score": 0.4977120720463953,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "235169271.31317.31317",
+      "group_id": "235169271.31317.31317",
+      "pair_id": "235169271.31317.31317|235345753.3081.3081",
+      "y": 1,
+      "score": 0.49183542755703263,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "235345753.3081.3081",
+      "group_id": "235169271.31317.31317",
+      "pair_id": "235169271.31317.31317|235345753.3081.3081",
+      "y": 0,
+      "score": 0.4698946177877787,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "241469002.6789.6789",
+      "group_id": "241469002.6789.6789",
+      "pair_id": "241469002.6789.6789|269677117.10123.10123",
+      "y": 1,
+      "score": 0.4904051114030778,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "246519050.1684.1684",
+      "group_id": "162766001.2409.2409",
+      "pair_id": "246519050.1684.1684|251857396.5871.5871",
+      "y": 1,
+      "score": 0.4949440355714045,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "246543204.1281.1281",
+      "group_id": "246543204.1281.1281",
+      "pair_id": "246543204.1281.1281|97711081.15939.15939",
+      "y": 0,
+      "score": 0.47699998147536177,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "251857396.5871.5871",
+      "group_id": "162766001.2409.2409",
+      "pair_id": "246519050.1684.1684|251857396.5871.5871",
+      "y": 0,
+      "score": 0.47492937541082386,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "254877713.23605.23605",
+      "group_id": "254877713.23605.23605",
+      "pair_id": "254877713.23605.23605|318394814.36482.36482",
+      "y": 1,
+      "score": 0.5005976440884755,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "260226312.867.867",
+      "group_id": "260226312.867.867",
+      "pair_id": "260226312.867.867|351874821.638.638",
+      "y": 0,
+      "score": 0.5371866402619914,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "266672416.14406.14406",
+      "group_id": "266672416.14406.14406",
+      "pair_id": "266672416.14406.14406|268780293.3361.3361",
+      "y": 1,
+      "score": 0.5132977693802058,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "266938227.4116.4116",
+      "group_id": "266938227.4116.4116",
+      "pair_id": "266938227.4116.4116|267971423.277.254",
+      "y": 1,
+      "score": 0.5303754371451606,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "267971423.277.254",
+      "group_id": "266938227.4116.4116",
+      "pair_id": "266938227.4116.4116|267971423.277.254",
+      "y": 0,
+      "score": 0.512820322797732,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "268780293.3361.3361",
+      "group_id": "266672416.14406.14406",
+      "pair_id": "266672416.14406.14406|268780293.3361.3361",
+      "y": 0,
+      "score": 0.47982377842844925,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "269677117.10123.10123",
+      "group_id": "241469002.6789.6789",
+      "pair_id": "241469002.6789.6789|269677117.10123.10123",
+      "y": 0,
+      "score": 0.47716423886882714,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "270629203.4318.4318",
+      "group_id": "224461507.7014.7014",
+      "pair_id": "224461507.7014.7014|270629203.4318.4318",
+      "y": 0,
+      "score": 0.4749807352684537,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "286761180.8636.8636",
+      "group_id": "286761180.8636.8636",
+      "pair_id": "286761180.8636.8636|286788087.9958.9958",
+      "y": 1,
+      "score": 0.5195863701796556,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "286788087.9958.9958",
+      "group_id": "286761180.8636.8636",
+      "pair_id": "286761180.8636.8636|286788087.9958.9958",
+      "y": 0,
+      "score": 0.517685741292296,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "288566610.12241.12241",
+      "group_id": "288566610.12241.12241",
+      "pair_id": "288566610.12241.12241|289646513.12638.12638",
+      "y": 1,
+      "score": 0.4877229445173849,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "289646513.12638.12638",
+      "group_id": "288566610.12241.12241",
+      "pair_id": "288566610.12241.12241|289646513.12638.12638",
+      "y": 0,
+      "score": 0.47243542487851375,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "292012508.4356.4356",
+      "group_id": "292012508.4356.4356",
+      "pair_id": "292012508.4356.4356|292222895.4877.4877",
+      "y": 0,
+      "score": 0.5210641517398749,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "292222895.4877.4877",
+      "group_id": "292012508.4356.4356",
+      "pair_id": "292012508.4356.4356|292222895.4877.4877",
+      "y": 1,
+      "score": 0.4830318766919599,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "297442170.199.199",
+      "group_id": "297442170.199.199",
+      "pair_id": "297442170.199.199|373222265.3618.3618",
+      "y": 1,
+      "score": 0.489852086470421,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "303753770.5587.5587",
+      "group_id": "303753770.5587.5587",
+      "pair_id": "303753770.5587.5587|304324057.6537.6537",
+      "y": 0,
+      "score": 0.5369943488880282,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "304324057.6537.6537",
+      "group_id": "303753770.5587.5587",
+      "pair_id": "303753770.5587.5587|304324057.6537.6537",
+      "y": 1,
+      "score": 0.4923127520815317,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "310432282.4023.4023",
+      "group_id": "310432282.4023.4023",
+      "pair_id": "310432282.4023.4023|310586657.7320.7320",
+      "y": 0,
+      "score": 0.502819264472455,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "310586657.7320.7320",
+      "group_id": "310432282.4023.4023",
+      "pair_id": "310432282.4023.4023|310586657.7320.7320",
+      "y": 1,
+      "score": 0.5002806973530349,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "315483727.17399.17399",
+      "group_id": "315483727.17399.17399",
+      "pair_id": "315483727.17399.17399|336553167.12996.13006",
+      "y": 0,
+      "score": 0.48796165940004327,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "318394814.36482.36482",
+      "group_id": "254877713.23605.23605",
+      "pair_id": "254877713.23605.23605|318394814.36482.36482",
+      "y": 0,
+      "score": 0.4904009454184006,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "321010577.39082.39082",
+      "group_id": "321010577.39082.39082",
+      "pair_id": "321010577.39082.39082|321816439.38850.38850",
+      "y": 0,
+      "score": 0.5011655404429326,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "321816439.38850.38850",
+      "group_id": "321010577.39082.39082",
+      "pair_id": "321010577.39082.39082|321816439.38850.38850",
+      "y": 1,
+      "score": 0.5426952344381494,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "326717186.115.115",
+      "group_id": "326717186.115.115",
+      "pair_id": "326717186.115.115|331148644.595.595",
+      "y": 0,
+      "score": 0.46985133096350445,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "327255584.24.24",
+      "group_id": "327255584.24.24",
+      "pair_id": "327255584.24.24|329379543.16.16",
+      "y": 1,
+      "score": 0.4686010613552879,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "328043589.16897.16897",
+      "group_id": "224461507.7014.7014",
+      "pair_id": "328043589.16897.16897|328290158.11714.11714",
+      "y": 0,
+      "score": 0.49661833124849625,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "328290158.11714.11714",
+      "group_id": "224461507.7014.7014",
+      "pair_id": "328043589.16897.16897|328290158.11714.11714",
+      "y": 1,
+      "score": 0.4907290912616323,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "329379543.16.16",
+      "group_id": "327255584.24.24",
+      "pair_id": "327255584.24.24|329379543.16.16",
+      "y": 0,
+      "score": 0.48408097922163845,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "330612945.15042.15042",
+      "group_id": "330612945.15042.15042",
+      "pair_id": "330612945.15042.15042|334586852.16024.16024",
+      "y": 0,
+      "score": 0.4597371217516951,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "331148644.595.595",
+      "group_id": "326717186.115.115",
+      "pair_id": "326717186.115.115|331148644.595.595",
+      "y": 1,
+      "score": 0.4966993212311352,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "334490665.47054.47054",
+      "group_id": "334490665.47054.47054",
+      "pair_id": "334490665.47054.47054|342127193.2653.2653",
+      "y": 0,
+      "score": 0.46538546416649895,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "334586852.16024.16024",
+      "group_id": "330612945.15042.15042",
+      "pair_id": "330612945.15042.15042|334586852.16024.16024",
+      "y": 1,
+      "score": 0.4794507099515745,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "336553167.12996.13006",
+      "group_id": "315483727.17399.17399",
+      "pair_id": "315483727.17399.17399|336553167.12996.13006",
+      "y": 1,
+      "score": 0.48011898441040857,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "336871240.3829.3829",
+      "group_id": "336871240.3829.3829",
+      "pair_id": "336871240.3829.3829|337479181.2630.2630",
+      "y": 0,
+      "score": 0.4986660061903646,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "337479181.2630.2630",
+      "group_id": "336871240.3829.3829",
+      "pair_id": "336871240.3829.3829|337479181.2630.2630",
+      "y": 1,
+      "score": 0.5326987996727219,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "342127193.2653.2653",
+      "group_id": "334490665.47054.47054",
+      "pair_id": "334490665.47054.47054|342127193.2653.2653",
+      "y": 1,
+      "score": 0.5176571837988908,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "34252121.10264.10264",
+      "group_id": "34252121.10264.10264",
+      "pair_id": "34252121.10264.10264|34321014.11100.11100",
+      "y": 0,
+      "score": 0.48378566345308766,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "34321014.11100.11100",
+      "group_id": "34252121.10264.10264",
+      "pair_id": "34252121.10264.10264|34321014.11100.11100",
+      "y": 1,
+      "score": 0.5192801894888286,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "345292304.3937.3937",
+      "group_id": "345292304.3937.3937",
+      "pair_id": "345292304.3937.3937|348963045.4017.4017",
+      "y": 0,
+      "score": 0.5067712025599281,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "348829120.23977.23977",
+      "group_id": "193641946.19885.19885",
+      "pair_id": "193641946.19885.19885|348829120.23977.23977",
+      "y": 1,
+      "score": 0.4856431731117954,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "348963045.4017.4017",
+      "group_id": "345292304.3937.3937",
+      "pair_id": "345292304.3937.3937|348963045.4017.4017",
+      "y": 1,
+      "score": 0.49916335427386693,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "351874821.638.638",
+      "group_id": "260226312.867.867",
+      "pair_id": "260226312.867.867|351874821.638.638",
+      "y": 1,
+      "score": 0.5207712716980103,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "360350612.10218.10218",
+      "group_id": "360350612.10218.10218",
+      "pair_id": "360350612.10218.10218|360718486.10941.10941",
+      "y": 0,
+      "score": 0.4919234763096432,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "360718486.10941.10941",
+      "group_id": "360350612.10218.10218",
+      "pair_id": "360350612.10218.10218|360718486.10941.10941",
+      "y": 1,
+      "score": 0.4944170062850789,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "364501079.2068.2068",
+      "group_id": "364501079.2068.2068",
+      "pair_id": "364501079.2068.2068|376289226.2495.2495",
+      "y": 0,
+      "score": 0.4846086704176903,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "367935035.5156.5156",
+      "group_id": "367935035.5156.5156",
+      "pair_id": "367935035.5156.5156|371222368.86.86",
+      "y": 0,
+      "score": 0.46920704702215216,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "369868547.5786.5786",
+      "group_id": "369868547.5786.5786",
+      "pair_id": "369868547.5786.5786|387467757.4580.4580",
+      "y": 1,
+      "score": 0.48131175166620255,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "37024991.30391.30391",
+      "group_id": "37024991.30391.30391",
+      "pair_id": "37024991.30391.30391|74476816.21756.21756",
+      "y": 1,
+      "score": 0.5065122574087387,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "371222368.86.86",
+      "group_id": "367935035.5156.5156",
+      "pair_id": "367935035.5156.5156|371222368.86.86",
+      "y": 1,
+      "score": 0.4703547030801951,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "373222265.3618.3618",
+      "group_id": "297442170.199.199",
+      "pair_id": "297442170.199.199|373222265.3618.3618",
+      "y": 0,
+      "score": 0.48464218134598236,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "376289226.2495.2495",
+      "group_id": "364501079.2068.2068",
+      "pair_id": "364501079.2068.2068|376289226.2495.2495",
+      "y": 1,
+      "score": 0.5231268838082894,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "387467757.4580.4580",
+      "group_id": "369868547.5786.5786",
+      "pair_id": "369868547.5786.5786|387467757.4580.4580",
+      "y": 0,
+      "score": 0.506277198360424,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "404574647.5587.5587",
+      "group_id": "404574647.5587.5587",
+      "pair_id": "404574647.5587.5587|413403411.7388.7388",
+      "y": 1,
+      "score": 0.490250066513343,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "407640062.17456.17456",
+      "group_id": "407640062.17456.17456",
+      "pair_id": "407640062.17456.17456|408188084.17839.17839",
+      "y": 0,
+      "score": 0.49704928803594683,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "408188084.17839.17839",
+      "group_id": "407640062.17456.17456",
+      "pair_id": "407640062.17456.17456|408188084.17839.17839",
+      "y": 1,
+      "score": 0.48816516266313853,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "408656204.14076.14076",
+      "group_id": "408656204.14076.14076",
+      "pair_id": "408656204.14076.14076|421718962.55161.55161",
+      "y": 1,
+      "score": 0.5126082194335029,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "40881974.82973.82973",
+      "group_id": "40881974.82973.82973",
+      "pair_id": "40881974.82973.82973|40896568.84562.84562",
+      "y": 0,
+      "score": 0.5268553704635321,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "40896568.84562.84562",
+      "group_id": "40881974.82973.82973",
+      "pair_id": "40881974.82973.82973|40896568.84562.84562",
+      "y": 1,
+      "score": 0.4903759603915784,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "410592194.54460.54460",
+      "group_id": "410592194.54460.54460",
+      "pair_id": "410592194.54460.54460|410756102.61051.61051",
+      "y": 1,
+      "score": 0.5004810554367639,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "410756102.61051.61051",
+      "group_id": "410592194.54460.54460",
+      "pair_id": "410592194.54460.54460|410756102.61051.61051",
+      "y": 0,
+      "score": 0.4917846409648287,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "413403411.7388.7388",
+      "group_id": "404574647.5587.5587",
+      "pair_id": "404574647.5587.5587|413403411.7388.7388",
+      "y": 0,
+      "score": 0.5213836968016324,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "421718962.55161.55161",
+      "group_id": "408656204.14076.14076",
+      "pair_id": "408656204.14076.14076|421718962.55161.55161",
+      "y": 0,
+      "score": 0.4964001710518137,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "424609838.21311.21311",
+      "group_id": "424609838.21311.21311",
+      "pair_id": "424609838.21311.21311|424708268.17278.17278",
+      "y": 0,
+      "score": 0.4976946405538155,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "424708268.17278.17278",
+      "group_id": "424609838.21311.21311",
+      "pair_id": "424609838.21311.21311|424708268.17278.17278",
+      "y": 1,
+      "score": 0.5099403081921533,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "433814085.6616.6616",
+      "group_id": "433814085.6616.6616",
+      "pair_id": "433814085.6616.6616|445892253.11382.11382",
+      "y": 1,
+      "score": 0.4966794863544594,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "43757112.2609.2609",
+      "group_id": "43757112.2609.2609",
+      "pair_id": "43757112.2609.2609|44112860.3247.3247",
+      "y": 0,
+      "score": 0.5125412005720301,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "44112860.3247.3247",
+      "group_id": "43757112.2609.2609",
+      "pair_id": "43757112.2609.2609|44112860.3247.3247",
+      "y": 1,
+      "score": 0.48413998757715926,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "445892253.11382.11382",
+      "group_id": "433814085.6616.6616",
+      "pair_id": "433814085.6616.6616|445892253.11382.11382",
+      "y": 0,
+      "score": 0.48928135604023915,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "446537979.4003.4003",
+      "group_id": "446537979.4003.4003",
+      "pair_id": "446537979.4003.4003|448449304.24597.24597",
+      "y": 0,
+      "score": 0.4911990938927621,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "448449304.24597.24597",
+      "group_id": "446537979.4003.4003",
+      "pair_id": "446537979.4003.4003|448449304.24597.24597",
+      "y": 1,
+      "score": 0.5098978548358302,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "463379283.1736.1736",
+      "group_id": "463379283.1736.1736",
+      "pair_id": "463379283.1736.1736|471462827.1311.1311",
+      "y": 1,
+      "score": 0.500227410115258,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "471462827.1311.1311",
+      "group_id": "463379283.1736.1736",
+      "pair_id": "463379283.1736.1736|471462827.1311.1311",
+      "y": 0,
+      "score": 0.523659059324487,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "47999857.46422.46422",
+      "group_id": "446537979.4003.4003",
+      "pair_id": "47999857.46422.46422|48915326.10781.10781",
+      "y": 1,
+      "score": 0.489928999691837,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "48915326.10781.10781",
+      "group_id": "446537979.4003.4003",
+      "pair_id": "47999857.46422.46422|48915326.10781.10781",
+      "y": 0,
+      "score": 0.4794775195700492,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "498961571.2546.2546",
+      "group_id": "336871240.3829.3829",
+      "pair_id": "498961571.2546.2546|499169754.3116.3116",
+      "y": 0,
+      "score": 0.5210795548496319,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "499169754.3116.3116",
+      "group_id": "336871240.3829.3829",
+      "pair_id": "498961571.2546.2546|499169754.3116.3116",
+      "y": 1,
+      "score": 0.5009555138704266,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "502802647.260.260",
+      "group_id": "502802647.260.260",
+      "pair_id": "502802647.260.260|509954386.3192.3192",
+      "y": 0,
+      "score": 0.4761261313500662,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "509954386.3192.3192",
+      "group_id": "502802647.260.260",
+      "pair_id": "502802647.260.260|509954386.3192.3192",
+      "y": 1,
+      "score": 0.4933166080571982,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "513868198.3527.3527",
+      "group_id": "513868198.3527.3527",
+      "pair_id": "513868198.3527.3527|521109525.5453.5453",
+      "y": 0,
+      "score": 0.477843484097789,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "521109525.5453.5453",
+      "group_id": "513868198.3527.3527",
+      "pair_id": "513868198.3527.3527|521109525.5453.5453",
+      "y": 1,
+      "score": 0.4969206662205164,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "52609372.5998.5998",
+      "group_id": "151740907.15404.15404",
+      "pair_id": "151740907.15404.15404|52609372.5998.5998",
+      "y": 0,
+      "score": 0.49750716558435765,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "53009475.3394.3394",
+      "group_id": "53009475.3394.3394",
+      "pair_id": "53009475.3394.3394|71938184.5473.5473",
+      "y": 0,
+      "score": 0.47289018514394643,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "530905027.3856.3856",
+      "group_id": "530905027.3856.3856",
+      "pair_id": "530905027.3856.3856|531859108.16373.16373",
+      "y": 1,
+      "score": 0.46770304376417043,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "531859108.16373.16373",
+      "group_id": "530905027.3856.3856",
+      "pair_id": "530905027.3856.3856|531859108.16373.16373",
+      "y": 0,
+      "score": 0.4873392052727572,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "548578347.7347.7347",
+      "group_id": "364501079.2068.2068",
+      "pair_id": "548578347.7347.7347|567687735.949.949",
+      "y": 1,
+      "score": 0.5495785163227813,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "557432640.16838.16838",
+      "group_id": "557432640.16838.16838",
+      "pair_id": "557432640.16838.16838|82495354.7169.7169",
+      "y": 1,
+      "score": 0.4986770933136268,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "567687735.949.949",
+      "group_id": "364501079.2068.2068",
+      "pair_id": "548578347.7347.7347|567687735.949.949",
+      "y": 0,
+      "score": 0.4970292138477601,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "619817658.8986.8986",
+      "group_id": "345292304.3937.3937",
+      "pair_id": "619817658.8986.8986|627652477.4357.4357",
+      "y": 0,
+      "score": 0.49470567736637056,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "622274329.861.861",
+      "group_id": "622274329.861.861",
+      "pair_id": "622274329.861.861|627259669.22950.22950",
+      "y": 1,
+      "score": 0.5353486290523186,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "62357027.107.107",
+      "group_id": "62357027.107.107",
+      "pair_id": "62357027.107.107|81794729.4185.4127",
+      "y": 1,
+      "score": 0.49544806067154396,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "627259669.22950.22950",
+      "group_id": "622274329.861.861",
+      "pair_id": "622274329.861.861|627259669.22950.22950",
+      "y": 0,
+      "score": 0.4900286880884003,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "627652477.4357.4357",
+      "group_id": "345292304.3937.3937",
+      "pair_id": "619817658.8986.8986|627652477.4357.4357",
+      "y": 1,
+      "score": 0.45471303327104373,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "64942649.2657.2657",
+      "group_id": "64942649.2657.2657",
+      "pair_id": "64942649.2657.2657|65876759.7334.7334",
+      "y": 1,
+      "score": 0.5619709805564029,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "65876759.7334.7334",
+      "group_id": "64942649.2657.2657",
+      "pair_id": "64942649.2657.2657|65876759.7334.7334",
+      "y": 0,
+      "score": 0.5289470070621181,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "664942534.663.663",
+      "group_id": "664942534.663.663",
+      "pair_id": "664942534.663.663|715975983.4994.4994",
+      "y": 0,
+      "score": 0.5140474813303006,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "66802637.1258.1258",
+      "group_id": "140863290.3931.3931",
+      "pair_id": "140863290.3931.3931|66802637.1258.1258",
+      "y": 1,
+      "score": 0.5008057933604588,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "67060948.159093.159093",
+      "group_id": "67060948.159093.159093",
+      "pair_id": "67060948.159093.159093|68073967.78384.78384",
+      "y": 0,
+      "score": 0.48505983159509297,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "67176679.3555.3555",
+      "group_id": "67176679.3555.3555",
+      "pair_id": "67176679.3555.3555|67603881.5508.5496",
+      "y": 0,
+      "score": 0.47323322930602624,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "67603881.5508.5496",
+      "group_id": "67176679.3555.3555",
+      "pair_id": "67176679.3555.3555|67603881.5508.5496",
+      "y": 1,
+      "score": 0.5210532488118013,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "68073967.78384.78384",
+      "group_id": "67060948.159093.159093",
+      "pair_id": "67060948.159093.159093|68073967.78384.78384",
+      "y": 1,
+      "score": 0.47851559478988515,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "69769376.16489.16489",
+      "group_id": "69769376.16489.16489",
+      "pair_id": "69769376.16489.16489|73120665.16783.16783",
+      "y": 0,
+      "score": 0.5087402300481205,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "699165828.1198.1198",
+      "group_id": "699165828.1198.1198",
+      "pair_id": "699165828.1198.1198|704887626.1835.1835",
+      "y": 1,
+      "score": 0.5014867987936176,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "70189795.71125.71125",
+      "group_id": "70189795.71125.71125",
+      "pair_id": "70189795.71125.71125|87225418.29847.29847",
+      "y": 0,
+      "score": 0.49688990966773305,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "704887626.1835.1835",
+      "group_id": "699165828.1198.1198",
+      "pair_id": "699165828.1198.1198|704887626.1835.1835",
+      "y": 0,
+      "score": 0.4948468857248475,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "715975983.4994.4994",
+      "group_id": "664942534.663.663",
+      "pair_id": "664942534.663.663|715975983.4994.4994",
+      "y": 1,
+      "score": 0.5062508306134059,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "71938184.5473.5473",
+      "group_id": "53009475.3394.3394",
+      "pair_id": "53009475.3394.3394|71938184.5473.5473",
+      "y": 1,
+      "score": 0.48612527812668543,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "72201153.22144.22144",
+      "group_id": "175543533.9096.9096",
+      "pair_id": "72201153.22144.22144|73456666.17206.17206",
+      "y": 1,
+      "score": 0.4549278754282598,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "73120665.16783.16783",
+      "group_id": "69769376.16489.16489",
+      "pair_id": "69769376.16489.16489|73120665.16783.16783",
+      "y": 1,
+      "score": 0.5157970278914942,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "73456666.17206.17206",
+      "group_id": "175543533.9096.9096",
+      "pair_id": "72201153.22144.22144|73456666.17206.17206",
+      "y": 0,
+      "score": 0.48122303026075997,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "73543963.4142.4142",
+      "group_id": "73543963.4142.4142",
+      "pair_id": "73543963.4142.4142|74513180.7599.7599",
+      "y": 1,
+      "score": 0.5297936635816575,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "737560967.10605.10605",
+      "group_id": "737560967.10605.10605",
+      "pair_id": "737560967.10605.10605|738558606.11396.11396",
+      "y": 0,
+      "score": 0.46781779005853275,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "738558606.11396.11396",
+      "group_id": "737560967.10605.10605",
+      "pair_id": "737560967.10605.10605|738558606.11396.11396",
+      "y": 1,
+      "score": 0.5158831069485007,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "74476816.21756.21756",
+      "group_id": "37024991.30391.30391",
+      "pair_id": "37024991.30391.30391|74476816.21756.21756",
+      "y": 0,
+      "score": 0.5269042240774674,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "74513180.7599.7599",
+      "group_id": "73543963.4142.4142",
+      "pair_id": "73543963.4142.4142|74513180.7599.7599",
+      "y": 0,
+      "score": 0.5525587191363609,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "81794729.4185.4127",
+      "group_id": "62357027.107.107",
+      "pair_id": "62357027.107.107|81794729.4185.4127",
+      "y": 0,
+      "score": 0.49445720713923474,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "82495354.7169.7169",
+      "group_id": "557432640.16838.16838",
+      "pair_id": "557432640.16838.16838|82495354.7169.7169",
+      "y": 0,
+      "score": 0.5127961867549848,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "82577579.2612.2612",
+      "group_id": "664942534.663.663",
+      "pair_id": "82577579.2612.2612|84002024.9799.9799",
+      "y": 1,
+      "score": 0.4911380624854925,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "84002024.9799.9799",
+      "group_id": "664942534.663.663",
+      "pair_id": "82577579.2612.2612|84002024.9799.9799",
+      "y": 0,
+      "score": 0.5440629597999075,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "87225418.29847.29847",
+      "group_id": "70189795.71125.71125",
+      "pair_id": "70189795.71125.71125|87225418.29847.29847",
+      "y": 1,
+      "score": 0.4951677861395393,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "92663499.3623.3623",
+      "group_id": "92663499.3623.3623",
+      "pair_id": "92663499.3623.3623|92664561.3854.3854",
+      "y": 0,
+      "score": 0.5184817069807994,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "92664561.3854.3854",
+      "group_id": "92663499.3623.3623",
+      "pair_id": "92663499.3623.3623|92664561.3854.3854",
+      "y": 1,
+      "score": 0.5100309939515995,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "92960315.5680.5680",
+      "group_id": "92960315.5680.5680",
+      "pair_id": "92960315.5680.5680|94748777.9565.9565",
+      "y": 0,
+      "score": 0.48900669042680145,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "94748777.9565.9565",
+      "group_id": "92960315.5680.5680",
+      "pair_id": "92960315.5680.5680|94748777.9565.9565",
+      "y": 1,
+      "score": 0.5021120575410822,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "96572304.14805.14805",
+      "group_id": "246543204.1281.1281",
+      "pair_id": "96572304.14805.14805|97711081.16397.16397",
+      "y": 0,
+      "score": 0.4503558695368796,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "97711081.15939.15939",
+      "group_id": "246543204.1281.1281",
+      "pair_id": "246543204.1281.1281|97711081.15939.15939",
+      "y": 1,
+      "score": 0.47769774130543613,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "97711081.16397.16397",
+      "group_id": "246543204.1281.1281",
+      "pair_id": "96572304.14805.14805|97711081.16397.16397",
+      "y": 1,
+      "score": 0.4775308343794374,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "97899746.2042.2042",
+      "group_id": "97899746.2042.2042",
+      "pair_id": "97899746.2042.2042|98463793.2187.2187",
+      "y": 0,
+      "score": 0.4972129574513241,
+      "partition": "development_OOF"
+    },
+    {
+      "model": "B2_SER",
+      "fold": 2,
+      "conversation_id": "98463793.2187.2187",
+      "group_id": "97899746.2042.2042",
+      "pair_id": "97899746.2042.2042|98463793.2187.2187",
+      "y": 1,
+      "score": 0.5665319160412315,
+      "partition": "development_OOF"
+    }
+  ],
+  "tuning": {
+    "model": "B2_SER",
+    "fold": 2,
+    "selected": {
+      "classifier__C": 0.1,
+      "representation__transformer_weights": {
+        "word": 1.0,
+        "layers": 0.05,
+        "semantic": 0.25
+      }
+    },
+    "inner_AP": 0.6382512941772611,
+    "configs": [
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6330709329103419
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6382512941772611
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6051538555459998
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5728674416289118
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6160925690395683
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6156698458684905
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6239970167386394
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5872488029170438
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.609893748778357
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6096113779616085
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6141020349595182
+      },
+      {
+        "params": {
+          "classifier__C": 0.1,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5973240108137938
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6246103206171717
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6291674415812295
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6021416261510503
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5614517532377171
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6119292933924259
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6160581532762628
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.607680940070724
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5674827413847365
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6149616183730172
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6170875470934397
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.6125161860324347
+      },
+      {
+        "params": {
+          "classifier__C": 1.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5694121991296297
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6017585978374197
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.609889367824331
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5875856003696409
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.05,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.558974948718066
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6022695897201547
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6065616771667551
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5895256458969254
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 0.2,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5595792631996966
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.0
+          }
+        },
+        "inner_AP": 0.6030933433042024
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 0.25
+          }
+        },
+        "inner_AP": 0.6055784066188047
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 1.0
+          }
+        },
+        "inner_AP": 0.5890498254352264
+      },
+      {
+        "params": {
+          "classifier__C": 10.0,
+          "representation__transformer_weights": {
+            "word": 1.0,
+            "layers": 1.0,
+            "semantic": 4.0
+          }
+        },
+        "inner_AP": 0.5638042015691273
+      }
+    ]
+  }
+}

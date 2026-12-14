@@ -1,0 +1,7 @@
+{
+  "status": "LOCKED",
+  "freeze_sha256": "FILL_AFTER_FREEZE",
+  "approved_by": "FILL_NAME",
+  "approved_at": "FILL_ISO_DATETIME",
+  "purpose": "Final one-shot evaluation of predeclared frozen panel"
+}

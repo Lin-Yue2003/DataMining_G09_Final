@@ -1,0 +1,10 @@
+{
+  "n_development_examples": 8,
+  "max_absolute_difference": {
+    "ER": 2.4139881134033203e-06,
+    "S": 2.4586915969848633e-07,
+    "Ind": 0.0,
+    "Joint": 0.0
+  },
+  "actual_final_test_read": false
+}

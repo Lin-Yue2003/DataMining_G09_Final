@@ -1,0 +1,13 @@
+{
+  "code_cells_executed": 16,
+  "errors": 0,
+  "method": "IPython in-process, no kernel server",
+  "Jupyter_kernel_execution": false,
+  "Colab_execution": false,
+  "all_training_and_test_flags_false": true,
+  "actual_holdout_read_or_evaluated": false,
+  "isolated_archive_extraction": true,
+  "source_workspace_models_unavailable": true,
+  "protected_holdout_absent": true,
+  "archive_snapshot_sha256": "396c8cb6510cdd5576352d3d7de5a977523a2902d9ce1844fb316bac83848fcb"
+}

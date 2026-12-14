@@ -1,0 +1,17 @@
+test_accumulation_matches_effective_batch_with_short_tail (test_protocol.NeuralSmokeTests.test_accumulation_matches_effective_batch_with_short_tail) ... ok
+test_joint_forward_gradient_and_epoch_tie (test_protocol.NeuralSmokeTests.test_joint_forward_gradient_and_epoch_tie) ... ok
+test_all_disabled_gates_do_no_IO (test_protocol.ProtocolTests.test_all_disabled_gates_do_no_IO) ... ok
+test_bootstrap_identical_scores (test_protocol.ProtocolTests.test_bootstrap_identical_scores) ... ok
+test_feature_allowlist_and_dimensions (test_protocol.ProtocolTests.test_feature_allowlist_and_dimensions) ... ok
+test_frozen_split_and_inner_isolation (test_protocol.ProtocolTests.test_frozen_split_and_inner_isolation) ... ok
+test_locked_release_stops_before_holdout_read (test_protocol.ProtocolTests.test_locked_release_stops_before_holdout_read) ... ok
+test_new_run_required_after_code_change (test_protocol.ProtocolTests.test_new_run_required_after_code_change) ... ok
+test_one_shot_guard (test_protocol.ProtocolTests.test_one_shot_guard) ... ok
+test_rank_budget_tie_and_AP (test_protocol.ProtocolTests.test_rank_budget_tie_and_AP) ... ok
+test_selection_guardrails_and_complete_seeds (test_protocol.ProtocolTests.test_selection_guardrails_and_complete_seeds) ... ok
+test_synthetic_final_end_to_end_and_repeated_read_block (test_protocol.ProtocolTests.test_synthetic_final_end_to_end_and_repeated_read_block) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 6.060s
+
+OK

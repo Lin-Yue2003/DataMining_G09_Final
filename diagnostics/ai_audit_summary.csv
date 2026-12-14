@@ -1,0 +1,5 @@
+relation,n_scored,n_NA,AI_positive,AI_negative,ROC_AUC_vs_AI,agreement_at_05,balanced_agreement_at_05,mean_score_AI_positive,mean_score_AI_negative,mean_NLI_neutral,reference
+addresses,31,5,26,5,0.19999999999999998,0.2903225806451613,0.25384615384615383,0.37636533,0.675516,0.5213668,AI blind review; not independent human gold; stratified by length
+personalizes,33,3,4,29,0.7155172413793103,0.8484848484848485,0.4827586206896552,0.0550826,0.03869315,0.90524805,AI blind review; not independent human gold; stratified by length
+resolves,29,7,17,12,0.5,0.41379310344827586,0.5,0.022935867,0.017054358,0.94870657,AI blind review; not independent human gold; stratified by length
+evades,32,4,2,30,0.8,0.9375,0.5,0.20339559,0.051685385,0.753607,AI blind review; not independent human gold; stratified by length

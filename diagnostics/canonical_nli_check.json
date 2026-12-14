@@ -1,0 +1,76 @@
+{
+  "classes": [
+    "contradiction",
+    "entailment",
+    "neutral"
+  ],
+  "rows": [
+    {
+      "premise": "A person is walking.",
+      "hypothesis": "Someone is moving.",
+      "expected_NLI": 1,
+      "predicted_NLI": 1,
+      "probabilities": [
+        0.0002060117549262941,
+        0.9859415888786316,
+        0.013852407224476337
+      ]
+    },
+    {
+      "premise": "A person is walking.",
+      "hypothesis": "No one is moving.",
+      "expected_NLI": 0,
+      "predicted_NLI": 0,
+      "probabilities": [
+        0.9990654587745667,
+        0.00025641790125519037,
+        0.0006781461997888982
+      ]
+    },
+    {
+      "premise": "A person is walking.",
+      "hypothesis": "The person is wearing a red shirt.",
+      "expected_NLI": 2,
+      "predicted_NLI": 2,
+      "probabilities": [
+        0.0013259162660688162,
+        0.0007828560192137957,
+        0.9978912472724915
+      ]
+    },
+    {
+      "premise": "A dog is sleeping.",
+      "hypothesis": "An animal is asleep.",
+      "expected_NLI": 1,
+      "predicted_NLI": 1,
+      "probabilities": [
+        0.0002317602775292471,
+        0.9908734560012817,
+        0.008894753642380238
+      ]
+    },
+    {
+      "premise": "A dog is sleeping.",
+      "hypothesis": "The dog is awake.",
+      "expected_NLI": 0,
+      "predicted_NLI": 0,
+      "probabilities": [
+        0.9987333416938782,
+        0.0006478482391685247,
+        0.0006188116385601461
+      ]
+    },
+    {
+      "premise": "A dog is sleeping.",
+      "hypothesis": "The dog owns a frisbee.",
+      "expected_NLI": 2,
+      "predicted_NLI": 2,
+      "probabilities": [
+        0.26480644941329956,
+        0.0017111962661147118,
+        0.7334823608398438
+      ]
+    }
+  ],
+  "correct": 6
+}

@@ -16,11 +16,12 @@ cd DataMining_G09_Final
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-core.txt -r requirements-dev.txt
+python scripts/assemble_cache.py
 PYTHONPATH=src python -m cga_pipeline.cli verify
 python -m unittest discover -s tests -v
 ```
 
-repo 已包含 development 資料與約 15 MB 的固定特徵快取；一般開發不需下載含測試集的原始全量 JSON。完整實驗請沿用下列固定設定。歷史報告在 `docs/history/`；各版本的分數與驗證紀錄已保留，正式入口統一使用 V6。
+repo 已包含 development 資料與約 15 MB 的固定特徵快取（兩個 binary parts；Notebook 自動還原，CLI 先執行 `scripts/assemble_cache.py`，SHA256 必須與原始快取完全一致）；一般開發不需下載含測試集的原始全量 JSON。完整實驗請沿用下列固定設定。歷史報告在 `docs/history/`；各版本的分數與驗證紀錄已保留，正式入口統一使用 V6。
 
 ## 目前研究進度
 
@@ -68,6 +69,7 @@ C組用可見文字規則匹配，**不是已驗證的「真的完成請求／�
 
 ```bash
 python -m pip install -r requirements-core.txt
+python scripts/assemble_cache.py
 PYTHONPATH=src python -m cga_pipeline.cli verify
 python -m unittest discover -s tests -v
 PYTHONPATH=src python -m cga_pipeline.cli lr --run team_baselines --models B0_Word B1_ER B1R_RegER B2_SER B3_ERInd
@@ -119,4 +121,4 @@ PYTHONPATH=src python -m cga_pipeline.cli summary --run development_v6
 
 ## Git repo 整理後檢查
 
-本次 repo 安裝核心／Notebook 需求後，10 項核心測試通過，2 項可選神經測試因本次未安裝 Torch／Transformers 而跳過；16 個 Notebook 程式區塊以 IPython 順序執行，無錯誤。前述 V6 工程證據仍保留其各自原始環境與日期，不當作本次重新執行神經實驗。新增下載器以合成檔驗證 checksum 接受／拒絕及保管員開關；未下載全量原始語料、未讀取或評估封存測試。
+本次 repo 安裝核心／Notebook 需求後，11 項核心測試通過，2 項可選神經測試因本次未安裝 Torch／Transformers 而跳過；16 個 Notebook 程式區塊以 IPython 順序執行，無錯誤。前述 V6 工程證據仍保留其各自原始環境與日期，不當作本次重新執行神經實驗。新增下載器以合成檔驗證 checksum 接受／拒絕及保管員開關；未下載全量原始語料、未讀取或評估封存測試。
