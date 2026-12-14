@@ -1,0 +1,11 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+Mean,ER24_JOINT,0.04525862068965517,0.0,0.09033221524407645,2000,conditional on existing development OOF; no refit/search correction
+Mean,P52,0.04741379310344827,0.006493506493506494,0.0876835878841153,2000,conditional on existing development OOF; no refit/search correction
+Mean,RF,0.05387931034482758,0.006506889427153853,0.09829149232914923,2000,conditional on existing development OOF; no refit/search correction
+Mean,A,0.036637931034482756,-0.004301307007786429,0.07692307692307693,2000,conditional on existing development OOF; no refit/search correction
+Mean,B,0.034482758620689655,-0.0064109442060085835,0.07692731277533038,2000,conditional on existing development OOF; no refit/search correction
+C,ER24_JOINT,0.03879310344827586,-0.008696125793312495,0.08577562985975182,2000,conditional on existing development OOF; no refit/search correction
+C,P52,0.040948275862068964,-0.0021552887837938484,0.08096723962532149,2000,conditional on existing development OOF; no refit/search correction
+C,RF,0.04741379310344827,-0.002159944087589876,0.09526414504532651,2000,conditional on existing development OOF; no refit/search correction
+C,A,0.03017241379310345,-0.01315861769809138,0.07407407407407407,2000,conditional on existing development OOF; no refit/search correction
+C,B,0.028017241379310345,-0.012987012987012988,0.06896732073293896,2000,conditional on existing development OOF; no refit/search correction

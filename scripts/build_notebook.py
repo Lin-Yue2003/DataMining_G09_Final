@@ -223,6 +223,24 @@ for mode, enabled in [("lopo", RUN_PAPER2018_LOPO), ("grouped5", RUN_PAPER2018_G
     display(pd.read_csv(folder/"comparison.csv"))
 print("保留集部分意外接觸但未算分，見 docs/DATA_ACCESS_LOG.md。")
 ''')
+    md('''## V7｜融合實驗與作業表格
+
+同一批 464 對，機率平均 Mean、等組權重 C、全部欄位 A、訓練折相關性前 76 欄 B。詳見 docs/V7.md。僅重跑開發集，會覆寫 outputs/v7。''')
+    code('''RUN_V7 = False
+if RUN_V7:
+    import v7, v7_analysis
+    for protocol_name in ["grouped5","lopo"]:
+        v7.run(protocol_name)
+    v7_analysis.analyze()
+for protocol_name in ["grouped5","lopo"]:
+    directory = ROOT/"outputs/v7"/protocol_name
+    print(protocol_name, "開發集配對正確率 ↑，Brier ↓，65% 為探索性門檻")
+    display(pd.read_csv(directory/"summary.csv").round(4))
+    display(pd.read_csv(directory/"ci.csv").round(4))
+    display(pd.read_csv(directory/"slices.csv").round(4))
+    display(pd.read_csv(directory/"errors.csv").round(4))
+display(pd.read_csv(ROOT/"outputs/v7/effects.csv").tail(4).round(5))
+''')
     md('''## 交付與寫文章
 
 交付protocol版本、run.json、環境、model/fold checkpoints、完整OOF、summary、配對區間與失敗版本。README、EXPERIMENT_PROTOCOL、RESULTS_AND_WRITING列出所有標準。

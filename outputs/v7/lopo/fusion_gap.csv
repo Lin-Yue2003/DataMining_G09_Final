@@ -1,0 +1,2 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+C,Mean,0.008620689655172414,-0.024070021881838075,0.043482780439302156,2000,conditional on existing development OOF; no refit/search correction
