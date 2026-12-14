@@ -1,0 +1,5 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+ER24,P52,0.02586206896551724,-0.029983432400502105,0.08009528514963292,2000,conditional on existing development OOF; no refit/search correction
+ER24,P50,0.04956896551724138,-0.010918830078218724,0.10870048309178741,2000,conditional on existing development OOF; no refit/search correction
+ER24_JOINT,P52,0.06465517241379311,0.006479132531466448,0.12237583136665944,2000,conditional on existing development OOF; no refit/search correction
+ER24_JOINT,P50,0.08836206896551724,0.029841319717203458,0.14894960806270988,2000,conditional on existing development OOF; no refit/search correction

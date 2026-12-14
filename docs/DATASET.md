@@ -76,3 +76,6 @@ Justine Zhang, Jonathan P. Chang, Cristian Danescu-Niculescu-Mizil, Lucas Dixon,
 ## 固定特徵快取的還原
 
 因上傳介面單次大小限制，原始快取以兩個 binary parts 存放；不是量化或重新抽取。Notebook 第一個程式區塊自動還原；CLI 先跑 `python scripts/assemble_cache.py`。還原檔 SHA256 必須等於 `cache/development_bank.meta.json`，維持逐 byte 相同及相同科學指紋。還原檔不追蹤 Git；兩個 parts 需要一併 clone。
+
+
+V6.2 另用 Cornell 新版 ZIP 取得開頭留言特徵，下載連結、校驗碼與對齊條件見[共同樣本說明](OVERLAP.md)。

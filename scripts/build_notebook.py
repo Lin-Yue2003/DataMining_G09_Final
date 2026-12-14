@@ -196,23 +196,32 @@ display(final_result)
 ''')
     md('''## 2018 原文比較補正
 
-先看 docs/PAPER2018_COMPARISON.md。原文是配對特徵差＋paired LR＋LOPO Accuracy；單段 .5 Accuracy 與 AP 都不能直接對照。以下先列 published reference 和舊 OOF 配對排序診斷，兩者不是同協議比較。原 50/52 維 bank 尚未重現；缺少時會明確報錯。''')
+先看 docs/PAPER2018_COMPARISON.md。原文是配對特徵差＋paired LR＋LOPO Accuracy；單段 .5 Accuracy 與 AP 都不能直接對照。以下先列 published reference 和舊 OOF 配對排序診斷，兩者不是同協議比較。下方另列 464 對共同樣本的 50／52 維方法重建與同條件比較。''')
     code('''from cga_pipeline.paper2018 import audit_existing, run_paired
 print("原文 Table3；不是本次重現結果：")
 display(pd.read_csv(ROOT/"references/paper2018_table3.csv"))
 print("508 development pairs；舊獨立分類器的配對排序診斷，未重訓，不是LOPO：")
 display(audit_existing(ROOT))
 ''')
+    md('''### 共同樣本重現｜464 對、425 頁
+
+使用原開發集的標籤與配對，只保留四則開頭留言 ID 與正規化文字皆吻合的配對。P50 結合兩則留言的 38 個禮貌策略和 12 個提示類型距離，P52 再加兩個毒性分數。ER24 使用情緒與互動特徵，ER24_JOINT 額外加入聯合語意向量。主比較用留一頁驗證，五折檢查穩健性。詳見 docs/OVERLAP.md。重跑會覆寫本機同名結果。''')
     code('''RUN_PAPER2018_GROUPED5 = False
 RUN_PAPER2018_LOPO = False
-PAPER_MODEL_IDS = ["PAIR_PRAGMATIC50"]  # 原50維尚缺，啟用前必須完成，不能用ER代替
-if RUN_PAPER2018_GROUPED5:
-    display(run_paired(ROOT, "paired_dev_grouped5_v1", "grouped5", PAPER_MODEL_IDS, enabled=True))
-if RUN_PAPER2018_LOPO:
-    display(run_paired(ROOT, "paired_dev_lopo_v1", "lopo", PAPER_MODEL_IDS, enabled=True))
-if not RUN_PAPER2018_GROUPED5 and not RUN_PAPER2018_LOPO:
-    print("SKIPPED: 新paired訓練與LOPO皆關閉。尚無原50/52維方法的實測分數。")
-print("資料存取限制：見 docs/DATA_ACCESS_LOG.md；保留集部分意外接觸但未算分。")
+sys.path.insert(0, str(ROOT/"scripts"))
+from compare_overlap import run, summarize
+for mode, enabled in [("lopo", RUN_PAPER2018_LOPO), ("grouped5", RUN_PAPER2018_GROUPED5)]:
+    names = ["P52","P50","ER24","ER24_JOINT"]
+    if mode == "grouped5":
+        names += ["Polite38","Prompt12","Toxic2"]
+    if enabled:
+        run(mode,names)
+        summarize(mode,names)
+    folder = ROOT/"outputs/overlap_v1"/mode
+    print(mode, "共同開發樣本，非原文全量。差值為候選模型減參考模型，單位為比例。")
+    display(pd.read_csv(folder/"summary.csv").rename(columns={"sum":"correct","size":"pairs","mean":"accuracy"}))
+    display(pd.read_csv(folder/"comparison.csv"))
+print("保留集部分意外接觸但未算分，見 docs/DATA_ACCESS_LOG.md。")
 ''')
     md('''## 交付與寫文章
 
