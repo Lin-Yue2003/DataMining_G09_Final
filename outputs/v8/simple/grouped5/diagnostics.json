@@ -1,0 +1,24 @@
+{
+  "ArchA": {
+    "arch": "ArchA_PureText",
+    "mean_best_epoch": 12.5,
+    "min_best_epoch": 8,
+    "max_best_epoch": 15,
+    "mean_stopped_epoch": 14.533333333333333,
+    "mean_temperature": 0.7773402044296494,
+    "mean_val_minus_train_loss": 0.06484799999999999
+  },
+  "ArchA_meta_weights": {
+    "Neural": 0.8867655782803361,
+    "Proxy": 0.3284158612578264
+  },
+  "ArchC": {
+    "arch": "ArchC_Unified",
+    "mean_best_epoch": 12.866666666666667,
+    "min_best_epoch": 9,
+    "max_best_epoch": 15,
+    "mean_stopped_epoch": 14.766666666666667,
+    "mean_temperature": 0.9531608497378701,
+    "mean_val_minus_train_loss": 0.09135333333333331
+  }
+}
