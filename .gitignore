@@ -39,3 +39,12 @@ cache/paper2018_training_only/
 !outputs/paired_dev_lopo_smoke_v1/
 !outputs/overlap_v1/
 !outputs/v7/
+!outputs/v8/
+
+# V8 local extracted caches and transfer checkpoints
+cache/v8_*.npz
+cache/v8_*.json
+cache/v8_cmv_pretrain/
+cache/cmv/
+
+HF_TOKEN

@@ -1,5 +1,21 @@
 # 交接版變更記錄
 
+## V8 最終精簡版 `ArchA_Stack` 與多階段優化（2026-12-16）
+
+- **V8.0（Stage 1，純 CPU）**：新增 [scripts/v8_tabular.py](../scripts/v8_tabular.py)，修補 103 對缺失 prompt 向量（改為訓練折均值填補與門控）、納入 V6 `DialogueProxy`（32 維）與跨輪升溫差值、對 1,536 維聯合語意做折內 PCA 降維，並建立 7 組內層分組 Log-Loss 調參＋零截距非負 L2 OOF Stacking（五折 `V8_Stack` 69.83% / Brier 0.2019；LOPO `V8_Ensemble` 70.47% / Brier 0.2019）。
+- **V8.1（Stage 2，GPU）**：新增 [scripts/v8_targeted_nli.py](../scripts/v8_targeted_nli.py)，以本地 FP16 `DeBERTa-v3-base-mnli-fever-anli` 抽出 16 維 Targeted NLI（批評對象拆解、管理脈絡、合作／拒絕／升級／修復），將 `V8_Stack_Gated` 推升至五折 **70.91% / Brier 0.1988（SD 3.99%）**、LOPO **70.04% / Brier 0.1994**。
+- **V8.2–V8.3（Stage 3–4，GPU 配對 LoRA ＋ 9 組融合）**：新增 [scripts/v8_pairwise_neural.py](../scripts/v8_pairwise_neural.py)（反對稱 Bradley-Terry Loss + RTX 3050 BF16 LoRA）與 [scripts/v8_fuse_all.py](../scripts/v8_fuse_all.py)；9 組融合 `V8_StackNeuralBlend` 達五折 **72.20%（335/464）/ Brier 0.1941**（對 `V7_C` 雙指標顯著更優），`V8_FullStack` 達最低 **Brier 0.1925**。
+- **V8.4–V8.5（剪枝與精簡早停架構，最終定案 `ArchA_Stack`）**：依剪枝消融移除 ConvoKit、2018 舊毒性 API、ONNX、PCA 與 TF-IDF；新增 [scripts/v8_simple.py](../scripts/v8_simple.py) 與 [run_v8_simple.sh](../run_v8_simple.sh) 實作架構 A 與架構 C（`max_epochs=15`、`patience=4` 權重級早停、`K=3` 內折 Bagging × 2 seeds、緊湊 LoRA `r=4`、Label Smoothing 與 Temperature Scaling）。最終選定 **`ArchA_Stack`**（**70.47% / 327 對 / Brier 0.1983**；缺提示切片由 57.28% 躍升至 **69.90%**），並新增 [scripts/v8_export_archA.py](../scripts/v8_export_archA.py) 與 [run_v8_export_and_upload.sh](../run_v8_export_and_upload.sh) 供全量開發集重訓匯出並以 `HF_TOKEN` 上傳 Hugging Face Hub。
+- 完整實驗紀錄與消融表見 [docs/V8.md](V8.md)；保留測試集仍維持封存未計分。
+
+## V7 多組特徵融合與消融（2026-12-16）
+
+- 比較機率平均（`Mean`）與四組等權縮放（`C`），於 464 對共同開發集建立五折與 LOPO 雙指標（Accuracy、Brier）基準與置換重要性分析；詳見 [docs/V7.md](V7.md)。
+
+## V6.2 共同開發樣本 2018 方法重建（2026-12-15）
+
+- 對齊 Cornell 新版 ZIP 的 464 對／425 頁共同開發樣本，重建 P50／P52 並與 ER24／ER24_JOINT 在 LOPO 與五折上同協議比較；詳見 [docs/OVERLAP.md](OVERLAP.md)。
+
 ## V6.1 評估補正（2026-12-14）
 
 - 更正原文的分析單位為配對判斷；單段 threshold Accuracy／AP 不可直接對照 Table3。

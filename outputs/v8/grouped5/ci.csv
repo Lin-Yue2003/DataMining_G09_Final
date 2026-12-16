@@ -1,0 +1,25 @@
+model,reference,delta_pair_accuracy,CI_low,CI_high,bootstrap_B,scope
+V8_PromptFix,V7_C,-0.004310344827586207,-0.01960891343436938,0.010940919037199124,2000,conditional on existing development OOF; no refit/search correction
+V8_PromptFix,V7_Mean,-0.010775862068965518,-0.045166167351773145,0.024282560706401765,2000,conditional on existing development OOF; no refit/search correction
+V8_PromptFix,V62_ER24_JOINT,0.034482758620689655,-0.012689753105463256,0.0829696645916566,2000,conditional on existing development OOF; no refit/search correction
+V8_PromptFix,V62_P52,0.036637931034482756,-0.006238313785483597,0.0777793006318793,2000,conditional on existing development OOF; no refit/search correction
+V8_Gated,V7_C,-0.0021551724137931034,-0.025265828418827196,0.021645021645021644,2000,conditional on existing development OOF; no refit/search correction
+V8_Gated,V7_Mean,-0.008620689655172414,-0.04264620122829078,0.02766700983756573,2000,conditional on existing development OOF; no refit/search correction
+V8_Gated,V62_ER24_JOINT,0.036637931034482756,-0.008755155787068414,0.08596020386033396,2000,conditional on existing development OOF; no refit/search correction
+V8_Gated,V62_P52,0.03879310344827586,-0.0021886668502229243,0.07992227433085175,2000,conditional on existing development OOF; no refit/search correction
+V8_PlusLexProxy,V7_C,0.0,-0.024229074889867842,0.02553327586989066,2000,conditional on existing development OOF; no refit/search correction
+V8_PlusLexProxy,V7_Mean,-0.00646551724137931,-0.04077472426046425,0.028325538822385244,2000,conditional on existing development OOF; no refit/search correction
+V8_PlusLexProxy,V62_ER24_JOINT,0.03879310344827586,-0.006479832262769628,0.08823993808049534,2000,conditional on existing development OOF; no refit/search correction
+V8_PlusLexProxy,V62_P52,0.040948275862068964,-0.002075122831993611,0.08261354195513705,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack,V7_C,0.017241379310344827,-0.019230769230769232,0.054001536710034964,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack,V7_Mean,0.010775862068965518,-0.02814005408907795,0.05011166766561063,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack,V62_ER24_JOINT,0.05603448275862069,0.008618847627468318,0.1043502415458937,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack,V62_P52,0.05818965517241379,0.010655962566129306,0.10301160213177377,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack_Gated,V7_C,0.008620689655172414,-0.027602317387179835,0.046908315565031986,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack_Gated,V7_Mean,0.0021551724137931034,-0.03617214081567844,0.039647577092511016,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack_Gated,V62_ER24_JOINT,0.04741379310344827,0.0,0.09677774619866418,2000,conditional on existing development OOF; no refit/search correction
+V8_Stack_Gated,V62_P52,0.04956896551724138,0.0021412132359669832,0.09556028368794324,2000,conditional on existing development OOF; no refit/search correction
+V8_Ensemble,V7_C,0.0021551724137931034,-0.023658468612833553,0.028018754189320018,2000,conditional on existing development OOF; no refit/search correction
+V8_Ensemble,V7_Mean,-0.004310344827586207,-0.03862868614149246,0.03024086055761958,2000,conditional on existing development OOF; no refit/search correction
+V8_Ensemble,V62_ER24_JOINT,0.040948275862068964,-0.004347826086956522,0.08836354355716877,2000,conditional on existing development OOF; no refit/search correction
+V8_Ensemble,V62_P52,0.04310344827586207,0.002002053388090352,0.08714817132526768,2000,conditional on existing development OOF; no refit/search correction
