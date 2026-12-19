@@ -1,50 +1,64 @@
-# Local environments / credentials
+# ---------- Local environments (uv / venv) and credentials ----------
 .venv/
 venv/
 .env
 .env.*
 !.env.example
+HF_TOKEN
+*.token
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+
+# ---------- Editor / OS / tool-generated files ----------
+.vscode/
+.idea/
+.github/modernize/
 .DS_Store
-# Raw corpus, sealed holdout, real release authorization
+Thumbs.db
+desktop.ini
+*.swp
+nohup.out
+/*.log
+
+# ---------- Raw corpus, sealed holdout, real release authorization ----------
 private/
 data/raw/
 configs/final_release.json
 configs/*release.local.json
-# Downloaded backbones and derived training cache
+
+# ---------- Model weights and derived caches (regenerated, or uploaded to HF) ----------
 models/
-cache/tfidf_training_only/
 *.onnx
 *.safetensors
 *.pt
+*.bin
 *.joblib
-# Keep shipped engineering evidence; new runs are local until reviewed
+*.partial
+*.zip
+# Rebuilt byte-identical from the versioned part00/part01 by scripts/assemble_cache.py
+cache/development_bank.npz
+cache/tfidf_training_only/
+cache/paper2018_training_only/
+cache/v8_*.npz
+cache/v8_*.json
+cache/v8_cmv_pretrain/
+cache/cmv/
+
+# ---------- Outputs: new runs stay local; reviewed evidence is whitelisted ----------
 outputs/*
 !outputs/RUN_REGISTER_TEMPLATE.csv
 !outputs/verification/
 !outputs/verification_controls/
 !outputs/verification_candidate_smoke/
-outputs/final_frozen/
-*.partial
-*.zip
-
-# Reconstructed byte-identical bank; versioned part00/part01 are retained
-cache/development_bank.npz
-
-cache/paper2018_training_only/
 !outputs/pair_diagnostic_v1/
 !outputs/paired_dev_grouped5_v1/
 !outputs/paired_dev_lopo_smoke_v1/
 !outputs/overlap_v1/
 !outputs/v7/
 !outputs/v8/
-
-# V8 local extracted caches and transfer checkpoints
-cache/v8_*.npz
-cache/v8_*.json
-cache/v8_cmv_pretrain/
-cache/cmv/
-
-HF_TOKEN
+# V9 development tables, and the one-time final test record (metrics, CIs, errors, freeze hash)
+!outputs/v9/
+!outputs/v9_final/
+outputs/final_frozen/

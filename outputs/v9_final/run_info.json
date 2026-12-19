@@ -1,0 +1,7 @@
+{
+  "tfidf_selected_C": 3.0,
+  "baseline_train_pairs": 508,
+  "n_test_pairs": 127,
+  "test_pages": 116,
+  "left_derails": 63
+}

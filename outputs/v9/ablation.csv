@@ -1,0 +1,7 @@
+study,variant,n_features,acc_pooled,acc_fold_mean,acc_fold_sd,brier_pooled
+"Set A/B/C (V7, same L2 LR, C=1)","Set A: all raw columns (1,612), one LR",1612.0,0.6508620689655172,0.6519766190555252,0.0337463147730573,0.2196715758022442
+"Set A/B/C (V7, same L2 LR, C=1)","Set B: top-76 |Pearson r| columns, chosen inside each training fold",76.0,0.6530172413793104,0.6530240891610377,0.0350612431672081,0.21631476483892
+"Set A/B/C (V7, same L2 LR, C=1)","Set C: same 1,612 columns, each of 4 groups scaled to equal total variance",1612.0,0.6810344827586207,0.6825309708550755,0.0625461153223388,0.2092577934584172
+Component ablation (V8.5 ArchA),Final model without the neural branch (regex only),,0.6163793103448276,0.6172275940371634,0.047805635020439254,0.23513916333367882
+Component ablation (V8.5 ArchA),Final model without the regex branch (neural only),,0.6918103448275862,0.6932578745489623,0.05330769874805334,0.20041494146770022
+Component ablation (V8.5 ArchA),Full final model,,0.7047413793103449,0.7064625859682593,0.055209103010249706,0.19828889506921585

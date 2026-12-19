@@ -1,0 +1,8 @@
+# Keep LF on every platform: data files are SHA256-pinned and .sh scripts must run in bash/WSL.
+* text=auto eol=lf
+*.npz binary
+*.npz.part* binary
+*.png binary
+*.npy binary
+*.pt binary
+*.joblib binary

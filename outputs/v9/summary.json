@@ -1,0 +1,24 @@
+{
+  "scope": "464 common development pairs, fixed page-grouped 5 folds; holdout not read",
+  "final_model": "ArchA_Stack",
+  "threshold_accuracy": 0.65,
+  "final_correct": 327,
+  "final_acc": 0.7047413793103449,
+  "final_acc_fold_mean_sd": [
+    0.7064625859682593,
+    0.055209103010249706
+  ],
+  "final_brier": 0.19828889506921585,
+  "final_folds_meeting_65": 4,
+  "proxy_selected_C": 0.01,
+  "proxy_effects_CI_excluding_0": [
+    "you_rate_t2",
+    "t1_question",
+    "t2_acknowledge",
+    "request_refusal",
+    "t1_request",
+    "quote_report_t2",
+    "moderation_t2",
+    "past_attack_t2"
+  ]
+}

@@ -1,5 +1,12 @@
 # 交接版變更記錄
 
+## V9 最終統整與配對版一次性測試流程（2026-12-19）
+
+- 新增 [FINAL.md](FINAL.md)：單一入口整理任務、資料、方法、開發集主表、消融、特徵效果、錯誤分析與限制，對應課程報告各節。
+- 新增 `scripts/v9_final_analysis.py`（CPU、只讀既有 OOF 與開發集）及 `outputs/v9/`；新增 `scripts/v9_final_test.py` 與 `tests/test_v9.py`（凍結→CONSUMED→建立 127 對→5 方法→報表，拒絕重跑）。
+- 新增 `.gitattributes`（LF）修正 Windows CRLF 造成的 SHA256 驗證失敗；新增 `setup_windows.ps1`。
+- 2026-12-19 完成 full508 重訓（RTX 3060 Laptop，91 分鐘）與一次性測試：ArchA_Stack 79/127（62.2%），Brier 0.214；DeBERTa LoRA only 82/127（64.6%）；TF-IDF 76/127；結果在 `outputs/v9_final/`，`CONSUMED` 已寫入。
+
 ## V8 最終精簡版 `ArchA_Stack` 與多階段優化（2026-12-16）
 
 - **V8.0（Stage 1，純 CPU）**：新增 [scripts/v8_tabular.py](../scripts/v8_tabular.py)，修補 103 對缺失 prompt 向量（改為訓練折均值填補與門控）、納入 V6 `DialogueProxy`（32 維）與跨輪升溫差值、對 1,536 維聯合語意做折內 PCA 降維，並建立 7 組內層分組 Log-Loss 調參＋零截距非負 L2 OOF Stacking（五折 `V8_Stack` 69.83% / Brier 0.2019；LOPO `V8_Ensemble` 70.47% / Brier 0.2019）。

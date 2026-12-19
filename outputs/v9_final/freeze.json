@@ -1,0 +1,27 @@
+{
+  "frozen_at": "2026-12-19T09:46:56+00:00",
+  "bundle_dir": "C:\\Users\\yunga\\Documents\\GitHub\\DataMining_G09_Final\\models\\v8_archA_stack",
+  "bundle_dataset": "full508",
+  "train_pairs": 508,
+  "files": {
+    "model_config.json": "be2fdb30b8b642f55454640aaa49733f8b1c6207b7e5759f9de77eb4f8aee0c1",
+    "proxy_lr.joblib": "602206808819e3054f20aef06c0ba8afe235e87ef2d2ca34a7f150ee3c4a67ee",
+    "inference.py": "e2d8193fb9dfb22b7974df4463c70a30f9517ef85b898ccac88a5079ece7a85d",
+    "member_seed42_inner0.pt": "8531a0df77dd724183a5573a47661f85aaee349c5d4717ef9674215a354280f0",
+    "member_seed42_inner1.pt": "0f22b185ce85efad4b55a6b5f07bca0ffc80917380da0d6ee599dece8af9aee9",
+    "member_seed42_inner2.pt": "3fdd44e251dc87da9aab4396b10822449584acd612eba50b007eb0acbaa4bbc5",
+    "member_seed43_inner0.pt": "dc3c693dc17a669bc8cb09b3c56eae0b49b0c257a0d81fa499134e8db0cca810",
+    "member_seed43_inner1.pt": "b19707f3caca750728331b06cc3f23599a1e9764222177a8de30386aa8b7fdde",
+    "member_seed43_inner2.pt": "f2fb945b7793eb594b7ea0ef34127d46cbcbe290d426f5da5ccca3fbab166f05"
+  },
+  "script_sha256": "d08ee0e6258f474eb7c4fc91001fdb2be80568c1e9d43b1569dee593e8f924c8",
+  "models": [
+    "Constant 0.5",
+    "TF-IDF paired LR",
+    "Regex proxies only",
+    "DeBERTa LoRA only",
+    "ArchA_Stack"
+  ],
+  "threshold_accuracy": 0.65,
+  "decision_rule": "choose left iff p_left > 0.5; ties go right"
+}
